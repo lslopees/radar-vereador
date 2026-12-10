@@ -1,6 +1,6 @@
 window.RX = {
   "posse": "2025-01-01",
-  "ger": "2026-11-13T15:24:30.764532",
+  "ger": "2026-12-10T14:49:25.639673",
   "ultima_proposta_data": "21/04/2026",
   "sal": {
     "v": 8541.98,
@@ -19,7 +19,7 @@ window.RX = {
         "b": 91,
         "c": 0,
         "h": 7,
-        "l": 13,
+        "l": 14,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/464",
@@ -33,12 +33,12 @@ window.RX = {
       "civil": "1º Vice-Presidente",
       "partid": "PP",
       "votos": 1150,
-      "P": 98,
+      "P": 99,
       "cat": {
         "b": 72,
         "c": 0,
         "h": 7,
-        "l": 10,
+        "l": 11,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/461",
@@ -52,12 +52,12 @@ window.RX = {
       "civil": "2º Vice-Presidente",
       "partid": "SOLIDARIEDADE",
       "votos": 1100,
-      "P": 97,
+      "P": 98,
       "cat": {
         "b": 53,
         "c": 0,
         "h": 7,
-        "l": 10,
+        "l": 11,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/534",
@@ -71,12 +71,12 @@ window.RX = {
       "civil": "1º Secretário",
       "partid": "NOVO",
       "votos": 1050,
-      "P": 95,
+      "P": 96,
       "cat": {
         "b": 126,
         "c": 0,
         "h": 7,
-        "l": 11,
+        "l": 12,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/458",
@@ -90,12 +90,12 @@ window.RX = {
       "civil": "2º Secretário",
       "partid": "SOLIDARIEDADE",
       "votos": 1000,
-      "P": 95,
+      "P": 96,
       "cat": {
         "b": 72,
         "c": 3,
         "h": 7,
-        "l": 14,
+        "l": 15,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/533",
@@ -109,12 +109,12 @@ window.RX = {
       "civil": "Vereadora",
       "partid": "UNIÃO",
       "votos": 950,
-      "P": 99,
+      "P": 100,
       "cat": {
         "b": 75,
         "c": 0,
         "h": 8,
-        "l": 11,
+        "l": 12,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/535",
@@ -133,7 +133,7 @@ window.RX = {
         "b": 73,
         "c": 1,
         "h": 8,
-        "l": 10,
+        "l": 11,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/462",
@@ -147,12 +147,12 @@ window.RX = {
       "civil": "Vereadora",
       "partid": "UNIÃO",
       "votos": 900,
-      "P": 99,
+      "P": 100,
       "cat": {
         "b": 77,
         "c": 0,
         "h": 7,
-        "l": 11,
+        "l": 12,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/536",
@@ -166,12 +166,12 @@ window.RX = {
       "civil": "Vereadora",
       "partid": "PSB",
       "votos": 880,
-      "P": 95,
+      "P": 97,
       "cat": {
         "b": 116,
         "c": 0,
         "h": 7,
-        "l": 9,
+        "l": 10,
         "o": 0
       },
       "url": "https://camaraibaiti.pr.gov.br/vereador/view/456",
@@ -184,18 +184,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
-      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
       "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
+      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Andre Sub Zero",
@@ -248,18 +248,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 163, de 30/03/2026",
-      "ementa": "realizada a roçada, limpeza e retirada de entulhos na localidade da Mina Velha.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12678/indicacao-n-163-de-30032026"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 162, de 30/03/2026",
       "ementa": "realizada a roçada e limpeza da quadra de skate do município.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12677/indicacao-n-162-de-30032026"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 163, de 30/03/2026",
+      "ementa": "realizada a roçada, limpeza e retirada de entulhos na localidade da Mina Velha.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12678/indicacao-n-163-de-30032026"
     },
     {
       "autor": "Andre Sub Zero",
@@ -272,14 +272,6 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 68 DE 05/02/2026",
-      "ementa": "execução de pavimentação asfáltica na Rua Maria Pereira Belão, nº 260, neste Município.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12224/indicacao-68-de-05022026"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 69 DE 05/02/2026",
       "ementa": "recuperação e manutenção do asfalto da Rua Ana Nery.",
       "status": "Aprovado",
@@ -288,10 +280,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 44 DE 29/01/2026",
-      "ementa": "fornecimento de kit lanche para os pacientes que realizam tratamento pelo município.",
+      "titulo": "INDICAÇÃO 68 DE 05/02/2026",
+      "ementa": "execução de pavimentação asfáltica na Rua Maria Pereira Belão, nº 260, neste Município.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12199/indicacao-44-de-29012026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12224/indicacao-68-de-05022026"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 36 DE 29/01/2026",
+      "ementa": "revitalização da Rua Rui Barbosa, principalmente no trecho em frente ao cemitério.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12191/indicacao-36-de-29012026"
     },
     {
       "autor": "Andre Sub Zero",
@@ -308,6 +308,14 @@ window.RX = {
       "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 44 DE 29/01/2026",
+      "ementa": "fornecimento de kit lanche para os pacientes que realizam tratamento pelo município.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12199/indicacao-44-de-29012026"
     },
     {
       "autor": "Andre Sub Zero",
@@ -348,14 +356,6 @@ window.RX = {
       "ementa": "revitalização da Rua Padre Estevão.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12192/indicacao-37-de-29012026"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 36 DE 29/01/2026",
-      "ementa": "revitalização da Rua Rui Barbosa, principalmente no trecho em frente ao cemitério.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12191/indicacao-36-de-29012026"
     },
     {
       "autor": "Andre Sub Zero",
@@ -488,10 +488,10 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 271-2025",
-      "ementa": "o recape asfáltico de todas as Ruas do Bairro João Edmundo de Carvalho.",
+      "titulo": "INDICAÇÃO Nº 274-2025",
+      "ementa": "para seja colocado uma lixeira e instalação de uma caixa d’água, como também a manutenção dos banheiros, da pia e do fogão no projeto Piá",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10885/indicacao-n-271-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10887/indicacao-n-274-2025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -504,10 +504,10 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 274-2025",
-      "ementa": "para seja colocado uma lixeira e instalação de uma caixa d’água, como também a manutenção dos banheiros, da pia e do fogão no projeto Piá",
+      "titulo": "INDICAÇÃO Nº 271-2025",
+      "ementa": "o recape asfáltico de todas as Ruas do Bairro João Edmundo de Carvalho.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10887/indicacao-n-274-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10885/indicacao-n-271-2025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -527,19 +527,19 @@ window.RX = {
     },
     {
       "autor": "Andre Sub Zero",
-      "tipo": "Moção / Homenagem",
-      "titulo": "Moção de Aplauso 02-2025",
-      "ementa": "MOÇÃO DE APLAUSO Nº 002 DE 30 DE JUNHO DE 2025, de autoria dos vereadores da 19º Legislatura: Aplausos aos Atletas do Município de Ibaiti pelo desempenho no 71º Jogos Escolares do Paraná na Fase Regional de Pinhalão e Fase Macrorregional de Cornélio Procópio",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10656/mocao-de-aplauso-02-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 248-2025",
       "ementa": "O Vereador que está subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para seja colocado traves na quadra de esporte do Bairro Edmundo de Carvalho ao lado do CRAS",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10654/indicacao-n-248-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Moção / Homenagem",
+      "titulo": "Moção de Aplauso 02-2025",
+      "ementa": "MOÇÃO DE APLAUSO Nº 002 DE 30 DE JUNHO DE 2025, de autoria dos vereadores da 19º Legislatura: Aplausos aos Atletas do Município de Ibaiti pelo desempenho no 71º Jogos Escolares do Paraná na Fase Regional de Pinhalão e Fase Macrorregional de Cornélio Procópio",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10656/mocao-de-aplauso-02-2025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -560,18 +560,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 232-2025",
-      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que se feito tapa buraco na Rua Abraão Fará.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10562/indicacao-n-232-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 234-2025",
       "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que se feita a pavimentação asfáltica na Rua Fernandes Carvalho.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10564/indicacao-n-234-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 232-2025",
+      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que se feito tapa buraco na Rua Abraão Fará.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10562/indicacao-n-232-2025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -624,10 +624,50 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 180-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o tapa buraco na Rua Bibiano Abílio Pedro descendo a delegacia.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10247/indicacao-n-180-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 181-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a limpeza e o calçamento em frente e ao redor do CEMEI Dona Francisquinha no Bairro Edmundo de Carvalho.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10248/indicacao-n-181-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 177-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o patrolamento e cascalhamento do Bairro Amora Preta sentido sítio do Neno e Nerei.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10244/indicacao-n-177-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 176-2025",
       "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a limpeza do bueiro na Rua Paraná em frente a farmácia Natal.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10243/indicacao-n-176-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 178-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o patrolamento e cascalhamento das estradas do Planalto.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10245/indicacao-n-178-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 179-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a limpeza na Rua atrás do departamento do DER, onde pessoal usa para fazer caminhada, próximo aos loteamentos.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10246/indicacao-n-179-2025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -656,46 +696,6 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 181-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a limpeza e o calçamento em frente e ao redor do CEMEI Dona Francisquinha no Bairro Edmundo de Carvalho.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10248/indicacao-n-181-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 179-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a limpeza na Rua atrás do departamento do DER, onde pessoal usa para fazer caminhada, próximo aos loteamentos.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10246/indicacao-n-179-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 178-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o patrolamento e cascalhamento das estradas do Planalto.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10245/indicacao-n-178-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 177-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o patrolamento e cascalhamento do Bairro Amora Preta sentido sítio do Neno e Nerei.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10244/indicacao-n-177-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 180-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o tapa buraco na Rua Bibiano Abílio Pedro descendo a delegacia.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10247/indicacao-n-180-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 171-2025",
       "ementa": "Os Vereadores subscreventes, requerem que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a colocação de lombada de 2 (duas) na Rua Manoel de Moura Bueno uma próxima ao Mercado Vovô João e outra próxima ao WSom.",
       "status": "Aprovado",
@@ -704,18 +704,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 162-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a manutenção do teto do Ginásio de Esportes Petezão.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10227/indicacao-n-162-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 167-2025",
       "ementa": "O Vereador que está subscreve, requer que após a tramitação regimental, seja encaminhada ao Prefeito Municipal indicação para que sejam tomadas as providências para que seja estabelecido que a Avenida Tertuliano de Moura Bueno e a Rua Elias Fadel tornem vias de mão única, ficando a Avenida para o acesso ao Bairro Atlanta e os seguintes e a Rua Elias Fadel para o retorno a área central do Município",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10233/indicacao-n-167-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 162-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a manutenção do teto do Ginásio de Esportes Petezão.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10227/indicacao-n-162-2025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -752,18 +752,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 122/2025",
-      "ementa": "RETOMADA DE REGULARIZAÇÃO FUNDIÁRIAS (CASINHAS DO BAIRRO 25)",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10119/indicacao-n-1222025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 123/2025",
       "ementa": "LOMBADA NA RUA JOSÉ FERNANDES DE CARVALHO, BEM COMO AS PLACAS DE SINALIZAÇÃO",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10120/indicacao-n-1232025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 122/2025",
+      "ementa": "RETOMADA DE REGULARIZAÇÃO FUNDIÁRIAS (CASINHAS DO BAIRRO 25)",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10119/indicacao-n-1222025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -776,18 +776,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 99/2025",
-      "ementa": "LETREIROS NAS ESTRADAS DA CIDADE PRÓXIMO AO POSTO AMARANTE QUE ESTA COLOCADO NO TREVO BEM VINDO IBAITI",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10085/indicacao-n-992025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 97/2025",
       "ementa": "IMPLANTAÇÃO DE UMA QUADRA SINTÉTICA NA VILA SANTO ANTÔNIO",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10098/indicacao-n-972025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 99/2025",
+      "ementa": "LETREIROS NAS ESTRADAS DA CIDADE PRÓXIMO AO POSTO AMARANTE QUE ESTA COLOCADO NO TREVO BEM VINDO IBAITI",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10085/indicacao-n-992025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -832,18 +832,10 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 13/2025",
-      "ementa": "ILUMINAÇÃO CAMPO JORGE BANUTH",
+      "titulo": "Indicação nº 18/2025",
+      "ementa": "VALE ALIMENTAÇÃO",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9959/indicacao-n-132025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 16/2025",
-      "ementa": "REVITALIZAÇÃO RUA PARANÁ",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9969/indicacao-n-162025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9967/indicacao-n-182025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -856,6 +848,14 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 16/2025",
+      "ementa": "REVITALIZAÇÃO RUA PARANÁ",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9969/indicacao-n-162025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 15/2025",
       "ementa": "KIT LANCHE PACIENTES",
       "status": "Aprovado",
@@ -864,18 +864,26 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 18/2025",
-      "ementa": "VALE ALIMENTAÇÃO",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9967/indicacao-n-182025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 14/2025",
       "ementa": "UNIFORMES REDE MUNICIPAL",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9973/indicacao-n-142025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 13/2025",
+      "ementa": "ILUMINAÇÃO CAMPO JORGE BANUTH",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9959/indicacao-n-132025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
     },
     {
       "autor": "Andre Sub Zero",
@@ -906,7 +914,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -960,18 +968,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Projeto de Lei",
-      "titulo": "PROJETO DE LEI Nº 002, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo.",
-      "ementa": "RESPOSIÇÃO VEREADORES",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4830/projeto-de-lei-n-002-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Projeto de Lei",
       "titulo": "PROJETO DE LEI Nº 001, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo Vereadores da 19ª Legislatura.",
       "ementa": "REPOSIÇÃO SERVIDORES CÂMARA",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/4829/projeto-de-lei-n-001-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo-vereadores-da-19-legislatura"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 002, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo.",
+      "ementa": "RESPOSIÇÃO VEREADORES",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4830/projeto-de-lei-n-002-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo"
     },
     {
       "autor": "Andre Sub Zero",
@@ -984,18 +992,18 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Projeto de Lei",
-      "titulo": "PROJETO DE LEI Nº 012-A - 2025",
-      "ementa": "Inclui a leitura da Bíblia Sagrada como recurso paradidático para a disseminação cultural, histórica, geográfica e arqueológica de seu conteúdo.",
-      "status": "INTEGRA - PROJETO DE LEI Nº 012-A/2025Integra",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6219/projeto-de-lei-n-012-a-2025"
-    },
-    {
-      "autor": "Andre Sub Zero",
-      "tipo": "Projeto de Lei",
       "titulo": "PROJETO DE LEI Nº 013 - 2025",
       "ementa": "Dispõe sobre a concessão do Auxílio Alimentação Natalino no ano de 2025, aos servidores públicos efetivos da Câmara Municipal de Ibaiti.",
       "status": "INTEGRA - PROJETO DE LEI Nº 013/2025Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/6372/projeto-de-lei-n-013-2025"
+    },
+    {
+      "autor": "Andre Sub Zero",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 012-A - 2025",
+      "ementa": "Inclui a leitura da Bíblia Sagrada como recurso paradidático para a disseminação cultural, histórica, geográfica e arqueológica de seu conteúdo.",
+      "status": "INTEGRA - PROJETO DE LEI Nº 012-A/2025Integra",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6219/projeto-de-lei-n-012-a-2025"
     },
     {
       "autor": "Andre Sub Zero",
@@ -1008,10 +1016,10 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 010/2025",
-      "ementa": "Concede o Título de Cidadão Honorário aos Ilustres Cidadãos.",
+      "titulo": "PROJETO DE LEI Nº 007/2025",
+      "ementa": "Concede o Título de Honra ao Mérito aos ilustres cidadãos.",
       "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4356/projeto-de-lei-n-0102025-5"
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4353/projeto-de-lei-n-0072025-5"
     },
     {
       "autor": "Andre Sub Zero",
@@ -1032,10 +1040,10 @@ window.RX = {
     {
       "autor": "Andre Sub Zero",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 007/2025",
-      "ementa": "Concede o Título de Honra ao Mérito aos ilustres cidadãos.",
+      "titulo": "PROJETO DE LEI Nº 010/2025",
+      "ementa": "Concede o Título de Cidadão Honorário aos Ilustres Cidadãos.",
       "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4353/projeto-de-lei-n-0072025-5"
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4356/projeto-de-lei-n-0102025-5"
     },
     {
       "autor": "Andre Sub Zero",
@@ -1072,18 +1080,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
-      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 207 de 25 de maio de 2026",
       "ementa": "patrolamento e cascalhamento na estrada de acesso ao Sítio Recanto Feliz, localizado na região do Banco da Terra, bairro Vassoural, neste município, visando garantir melhores condições de tráfego e segurança aos moradores e produtores rurais da localidade.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12960/indicacao-n-207-de-25-de-maio-de-2026"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
+      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1104,18 +1112,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 191, de 11 de maio de 2026",
-      "ementa": "instalação de refletores nos cemitérios das localidades de Vassoural e Vila Guay, com o objetivo de melhorar a iluminação, garantir maior segurança aos visitantes e servidores, além de proporcionar melhores condições de visibilidade no período noturno.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12891/indicacao-n-191-de-11-de-maio-de-2026"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 190, de 11 de maio de 2026",
       "ementa": "patrolamento e cascalhamento da Rua Jovino Carlos Pinto e da Rua Roque Balei, próximo à Avenida Tertuliano, nas imediações da FEATI, garantindo melhores condições de trafegabilidade, segurança aos moradores e usuários das vias e a devida manutenção da infraestrutura urbana local.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12890/indicacao-n-190-de-11-de-maio-de-2026"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 191, de 11 de maio de 2026",
+      "ementa": "instalação de refletores nos cemitérios das localidades de Vassoural e Vila Guay, com o objetivo de melhorar a iluminação, garantir maior segurança aos visitantes e servidores, além de proporcionar melhores condições de visibilidade no período noturno.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12891/indicacao-n-191-de-11-de-maio-de-2026"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1144,18 +1152,26 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 136, de 12/03/2026",
-      "ementa": "realização de aquisição de tambores de lixo para o bairro da Vila Guay.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12504/indicacao-n-136-de-12032026"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 138 de 12/03/2026",
       "ementa": "iluminação no campo da Vila Guay.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12506/indicacao-n-138-de-12032026"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 137, de 12/03/2026",
+      "ementa": "reforma na capela mortuária da Vila Guay.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12505/indicacao-n-137-de-12032026"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 136, de 12/03/2026",
+      "ementa": "realização de aquisição de tambores de lixo para o bairro da Vila Guay.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12504/indicacao-n-136-de-12032026"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1168,10 +1184,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 137, de 12/03/2026",
-      "ementa": "reforma na capela mortuária da Vila Guay.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12505/indicacao-n-137-de-12032026"
+      "titulo": "INDICAÇÃO 52 DE 05/02/2026",
+      "ementa": "serviço de tapa-buraco na Rua José de Moura Bueno, especificamente em frente à Tabacaria do Ditinho.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12207/indicacao-52-de-05022026"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 51 DE 05/02/2026",
+      "ementa": "patrolamento e cascalhamento da estrada Pico Agudo Cazú, sentido granja do Wilson.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12206/indicacao-51-de-05022026"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1200,22 +1224,6 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 52 DE 05/02/2026",
-      "ementa": "serviço de tapa-buraco na Rua José de Moura Bueno, especificamente em frente à Tabacaria do Ditinho.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12207/indicacao-52-de-05022026"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 51 DE 05/02/2026",
-      "ementa": "patrolamento e cascalhamento da estrada Pico Agudo Cazú, sentido granja do Wilson.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12206/indicacao-51-de-05022026"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 45 DE 29/01/2026",
       "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
       "status": "Aprovado",
@@ -1224,18 +1232,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
-      "ementa": "revitalização da Rua Tertuliano Moura.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 27 de 29/01/2026",
       "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
+      "ementa": "revitalização da Rua Tertuliano Moura.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1288,26 +1296,10 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 264-2025",
-      "ementa": "ponte de concreto, na estrada do Shigueto",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10820/indicacao-n-264-2025"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 265-2025",
       "ementa": "ponte de concreto, na estrada os Carneiros, rio do Engano",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10821/indicacao-n-265-2025"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 266-2025",
-      "ementa": "ponte de concreto, na estrada os Carneiros, rio da volta Zé do Juca",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10822/indicacao-n-266-2025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1320,10 +1312,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 259-2025",
-      "ementa": "O Vereador que esta subscreve, nos termos do art. 95 do Regimento Interno desta Casa Legislativa, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que seja realizado o recape asfáltico na Rua Gabriel Altvater e na Rua General Rondon, no Distrito da Vila Guay.",
+      "titulo": "INDICAÇÃO Nº 264-2025",
+      "ementa": "ponte de concreto, na estrada do Shigueto",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10800/indicacao-n-259-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10820/indicacao-n-264-2025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 266-2025",
+      "ementa": "ponte de concreto, na estrada os Carneiros, rio da volta Zé do Juca",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10822/indicacao-n-266-2025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1332,6 +1332,14 @@ window.RX = {
       "ementa": "O Vereador que esta subscreve, nos termos do art. 95 do Regimento Interno desta Casa Legislativa, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que seja colocado caixa de lixo nas margens da rodovia PR 436, estrada de acesso ao Senhor Lázaro e Dona Ivone.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10801/indicacao-n-260-2025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 259-2025",
+      "ementa": "O Vereador que esta subscreve, nos termos do art. 95 do Regimento Interno desta Casa Legislativa, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que seja realizado o recape asfáltico na Rua Gabriel Altvater e na Rua General Rondon, no Distrito da Vila Guay.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10800/indicacao-n-259-2025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1344,14 +1352,6 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 246-2025",
-      "ementa": "O Vereador que está subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja feita a manutenção e conserto da academia do ar livre no Distrito do Vassoural.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10637/indicacao-n-246-2025"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 245-2025",
       "ementa": "O Vereador que está subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja feita o patrolamento e cascalhamento Rua Tertuliano no Bairro Flamenguinho.",
       "status": "Aprovado",
@@ -1360,10 +1360,10 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 239-2025",
-      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja colocado iluminação de LED em todas as Ruas do Bairro Vila Guay.",
+      "titulo": "INDICAÇÃO Nº 246-2025",
+      "ementa": "O Vereador que está subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja feita a manutenção e conserto da academia do ar livre no Distrito do Vassoural.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10605/indicacao-n-239-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10637/indicacao-n-246-2025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1372,6 +1372,14 @@ window.RX = {
       "ementa": "Os Vereadores que esta subscrevem, requerem que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja feito um centro recreativo e esportivo na praça Júlio Faráh.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10603/indicacao-n-237-2025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 239-2025",
+      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja colocado iluminação de LED em todas as Ruas do Bairro Vila Guay.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10605/indicacao-n-239-2025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1392,18 +1400,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 213-2025",
-      "ementa": "O Vereador que esta subscreve, nos termos do art. 95 do Regimento Interno desta Casa Legislativa, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito indicação para que junto da Secretaria competente construção que seja feita a reforma do prédio e a troca da iluminação da quadra de Esporte do projeto da Guarda Mirim Saturnino Braz,  no Distrito da Vila Guay.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10381/indicacao-n-213-2025"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 214-2025",
       "ementa": "Os Vereadores que esta subscrevem, requerem que após a tramitação regimental, seja encaminhada ao Prefeito Municipal, a fim de que sejam tomadas as providências para a reforma e regularização da documentação do Aeroporto Moisés Lupion, localizado no Distrito do Campinhos, neste Município.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10382/indicacao-n-214-2025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 213-2025",
+      "ementa": "O Vereador que esta subscreve, nos termos do art. 95 do Regimento Interno desta Casa Legislativa, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito indicação para que junto da Secretaria competente construção que seja feita a reforma do prédio e a troca da iluminação da quadra de Esporte do projeto da Guarda Mirim Saturnino Braz,  no Distrito da Vila Guay.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10381/indicacao-n-213-2025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1464,14 +1472,6 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 103/2025",
-      "ementa": "LOMBADA EM FRENTE A AUTO ELÉTRICA DO GORDO",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10101/indicacao-n-1032025"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 102/2025",
       "ementa": "LOMBADA NA AV. PAULO CRUZ PIMENTEL Nº190 EM FRENTE A OFICINA VELOSTER",
       "status": "Aprovado",
@@ -1484,6 +1484,14 @@ window.RX = {
       "ementa": "REFORMA DA PONTE CASÚ NO PICO AGUDO DA VILA GUAY",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10102/indicacao-n-1042025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 103/2025",
+      "ementa": "LOMBADA EM FRENTE A AUTO ELÉTRICA DO GORDO",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10101/indicacao-n-1032025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1504,14 +1512,6 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 58/2025",
-      "ementa": "ILUMINAÇÃO DO CAMPO DE FUTEBOL VILA GUAY",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10058/indicacao-n-582025"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 56/2025",
       "ementa": "CONSTRUÇÃO DE GUARDA RAIL NA PONTE DA VIA GUAY",
       "status": "Aprovado",
@@ -1528,10 +1528,26 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 58/2025",
+      "ementa": "ILUMINAÇÃO DO CAMPO DE FUTEBOL VILA GUAY",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10058/indicacao-n-582025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 26/2025",
       "ementa": "TROCA DE LÂMPADAS VASSOURAL",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9976/indicacao-n-262025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 22/2025",
+      "ementa": "REVISÃO CALHAS, COLOCAÇÃO DE AR CONDICIONADO UBD PAINEIRAS",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9980/indicacao-n-222025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1560,18 +1576,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 22/2025",
-      "ementa": "REVISÃO CALHAS, COLOCAÇÃO DE AR CONDICIONADO UBD PAINEIRAS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9980/indicacao-n-222025"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 03/2025",
       "ementa": "Cobertura de manta asfáltica do Distrito da Vila Guay",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9947/indicacao-n-032025"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 05/2025",
+      "ementa": "Cascalhamento e patrolamento das estradas Santa Laura e do Assentamento Santa Laura",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9949/indicacao-n-052025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1584,10 +1600,10 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 05/2025",
-      "ementa": "Cascalhamento e patrolamento das estradas Santa Laura e do Assentamento Santa Laura",
+      "titulo": "Indicação nº 01/2025",
+      "ementa": "Construção de uma quadra poliesportiva de grama sintética e um parquinho",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9949/indicacao-n-052025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9945/indicacao-n-012025"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1607,11 +1623,11 @@ window.RX = {
     },
     {
       "autor": "Beto da Vila Guay",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 01/2025",
-      "ementa": "Construção de uma quadra poliesportiva de grama sintética e um parquinho",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9945/indicacao-n-012025"
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1642,7 +1658,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -1696,18 +1712,18 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Projeto de Lei",
-      "titulo": "PROJETO DE LEI Nº 001, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo Vereadores da 19ª Legislatura.",
-      "ementa": "REPOSIÇÃO SERVIDORES CÂMARA",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4829/projeto-de-lei-n-001-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo-vereadores-da-19-legislatura"
-    },
-    {
-      "autor": "Beto da Vila Guay",
-      "tipo": "Projeto de Lei",
       "titulo": "PROJETO DE LEI Nº 002, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo.",
       "ementa": "RESPOSIÇÃO VEREADORES",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/4830/projeto-de-lei-n-002-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo"
+    },
+    {
+      "autor": "Beto da Vila Guay",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 001, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo Vereadores da 19ª Legislatura.",
+      "ementa": "REPOSIÇÃO SERVIDORES CÂMARA",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4829/projeto-de-lei-n-001-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo-vereadores-da-19-legislatura"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1736,10 +1752,10 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 007/2025",
-      "ementa": "Concede o Título de Honra ao Mérito aos ilustres cidadãos.",
+      "titulo": "PROJETO DE LEI Nº 009/2025",
+      "ementa": "Concede o Título de Cidadão Benemérito aos ilustres cidadãos.",
       "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4353/projeto-de-lei-n-0072025-5"
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4355/projeto-de-lei-n-0092025-5"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1752,10 +1768,10 @@ window.RX = {
     {
       "autor": "Beto da Vila Guay",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 009/2025",
-      "ementa": "Concede o Título de Cidadão Benemérito aos ilustres cidadãos.",
+      "titulo": "PROJETO DE LEI Nº 007/2025",
+      "ementa": "Concede o Título de Honra ao Mérito aos ilustres cidadãos.",
       "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4355/projeto-de-lei-n-0092025-5"
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4353/projeto-de-lei-n-0072025-5"
     },
     {
       "autor": "Beto da Vila Guay",
@@ -1784,18 +1800,18 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
-      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
       "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
+      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Márcia",
@@ -1848,6 +1864,22 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 100 de 19/02/2026",
+      "ementa": "estudo técnico e providências necessárias para a implantação de um CAPS – Centro de Atenção Psicossocial – no Município.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12286/indicacao-de-n-100-de-19022026"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 101 de 19/02/2026",
+      "ementa": "operação tapa-buracos em todas as ruas do Bairro Oscar Arieta Negrão.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12287/indicacao-de-n-101-de-19022026"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO DE Nº 105 de 19/02/2026",
       "ementa": "instalação de academia ao ar livre no Bairro São Roque do Pico.",
       "status": "Aprovado",
@@ -1864,26 +1896,18 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 101 de 19/02/2026",
-      "ementa": "operação tapa-buracos em todas as ruas do Bairro Oscar Arieta Negrão.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12287/indicacao-de-n-101-de-19022026"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 100 de 19/02/2026",
-      "ementa": "estudo técnico e providências necessárias para a implantação de um CAPS – Centro de Atenção Psicossocial – no Município.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12286/indicacao-de-n-100-de-19022026"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 63 DE 05/02/2026",
       "ementa": "manutenção da ponte localizada na descida da Mina Velha, bem como a colocação de proteção (guarda-corpo) em ambos os lados da referida ponte.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12219/indicacao-63-de-05022026"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 27 de 29/01/2026",
+      "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
     },
     {
       "autor": "Márcia",
@@ -1900,14 +1924,6 @@ window.RX = {
       "ementa": "Projeto de Lei que torne ponto facultativo o dia do Aniversário de todos os Servidores Públicos Municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12181/indicacao-26-de-29012026"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 27 de 29/01/2026",
-      "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
     },
     {
       "autor": "Márcia",
@@ -2008,18 +2024,18 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 199-2025",
-      "ementa": "A Vereadora subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que seja disponibilizado um telefone celular para o Conselho Tutelar.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10301/indicacao-n-199-2025"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 205-2025",
       "ementa": "A Vereadora que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências legais junto ao departamento competente para que seja concedido adicional de insalubridade às serventes escolares.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10307/indicacao-n-205-2025"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 199-2025",
+      "ementa": "A Vereadora subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que seja disponibilizado um telefone celular para o Conselho Tutelar.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10301/indicacao-n-199-2025"
     },
     {
       "autor": "Márcia",
@@ -2064,26 +2080,10 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 130/2025",
-      "ementa": "DISPONIBILIZAÇÃO DE 1 PROFISSIONAL MÉDICO OBSTETRÍCIA PARA ATENDIMENTO NO HOSPITAL",
+      "titulo": "Indicação nº 125/2025",
+      "ementa": "VIABILIDADE DE INSTALAÇÃO DE UMA LOMBADA OU UMA ROTATÓRIA NO VIADUTO QUE DÁ ACESSO A VILA SANTO ANTÔNIO",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10127/indicacao-n-1302025"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 129/2025",
-      "ementa": "DISPONIBILIZAÇÃO DE 2 PROFISSIONAIS MÉDICOS PARA ATENDIMENTO NO HOSPITAL 24  HRS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10126/indicacao-n-1292025"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 127/2025",
-      "ementa": "CRIAÇÃO DE GUARDA MUNICIPAL",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10124/indicacao-n-1272025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10122/indicacao-n-1252025-2"
     },
     {
       "autor": "Márcia",
@@ -2096,10 +2096,10 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 125/2025",
-      "ementa": "VIABILIDADE DE INSTALAÇÃO DE UMA LOMBADA OU UMA ROTATÓRIA NO VIADUTO QUE DÁ ACESSO A VILA SANTO ANTÔNIO",
+      "titulo": "Indicação nº 127/2025",
+      "ementa": "CRIAÇÃO DE GUARDA MUNICIPAL",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10122/indicacao-n-1252025-2"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10124/indicacao-n-1272025"
     },
     {
       "autor": "Márcia",
@@ -2112,10 +2112,18 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 109/2025",
-      "ementa": "LIXEIRA NAS APROXIMIDADES DO ASILO",
+      "titulo": "Indicação nº 129/2025",
+      "ementa": "DISPONIBILIZAÇÃO DE 2 PROFISSIONAIS MÉDICOS PARA ATENDIMENTO NO HOSPITAL 24  HRS",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10107/indicacao-n-1092025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10126/indicacao-n-1292025"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 130/2025",
+      "ementa": "DISPONIBILIZAÇÃO DE 1 PROFISSIONAL MÉDICO OBSTETRÍCIA PARA ATENDIMENTO NO HOSPITAL",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10127/indicacao-n-1302025"
     },
     {
       "autor": "Márcia",
@@ -2128,10 +2136,10 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 45/2025",
-      "ementa": "AQUISIÇAO DE ACADEMIA AO AR LIVRE PARA O BAIRRO DO SÃO ROQUE DO PICO",
+      "titulo": "Indicação nº 109/2025",
+      "ementa": "LIXEIRA NAS APROXIMIDADES DO ASILO",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10044/indicacao-n-452025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10107/indicacao-n-1092025"
     },
     {
       "autor": "Márcia",
@@ -2144,10 +2152,26 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 45/2025",
+      "ementa": "AQUISIÇAO DE ACADEMIA AO AR LIVRE PARA O BAIRRO DO SÃO ROQUE DO PICO",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10044/indicacao-n-452025"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 87/2025",
       "ementa": "PROJETO DE LEI QUE ALTERE A NOMENCLATURA E ATRIBUIÇÕES DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, PARA INCLUIR PARTICIPAÇÃO DOS DIREITOS DAS MULHERES",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10088/indicacao-n-872025"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 17/2025",
+      "ementa": "REVITALIZAÇÃO PRAÇA JULIO FARAH",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9968/indicacao-n-172025"
     },
     {
       "autor": "Márcia",
@@ -2159,11 +2183,11 @@ window.RX = {
     },
     {
       "autor": "Márcia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 17/2025",
-      "ementa": "REVITALIZAÇÃO PRAÇA JULIO FARAH",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9968/indicacao-n-172025"
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
     },
     {
       "autor": "Márcia",
@@ -2194,7 +2218,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -2296,18 +2320,18 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 007/2025",
-      "ementa": "Concede o Título de Honra ao Mérito aos ilustres cidadãos.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4353/projeto-de-lei-n-0072025-5"
-    },
-    {
-      "autor": "Márcia",
-      "tipo": "Moção / Homenagem",
       "titulo": "PROJETO DE LEI Nº 010/2025",
       "ementa": "Concede o Título de Cidadão Honorário aos Ilustres Cidadãos.",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/4356/projeto-de-lei-n-0102025-5"
+    },
+    {
+      "autor": "Márcia",
+      "tipo": "Moção / Homenagem",
+      "titulo": "PROJETO DE LEI Nº 008/2025",
+      "ementa": "Concede o Título de Cidadão honorário aos ilustres cidadãos.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4354/projeto-de-lei-n-0082025-5"
     },
     {
       "autor": "Márcia",
@@ -2320,10 +2344,10 @@ window.RX = {
     {
       "autor": "Márcia",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 008/2025",
-      "ementa": "Concede o Título de Cidadão honorário aos ilustres cidadãos.",
+      "titulo": "PROJETO DE LEI Nº 007/2025",
+      "ementa": "Concede o Título de Honra ao Mérito aos ilustres cidadãos.",
       "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4354/projeto-de-lei-n-0082025-5"
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4353/projeto-de-lei-n-0072025-5"
     },
     {
       "autor": "Márcia",
@@ -2344,18 +2368,18 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
-      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
       "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
+      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "César Tropesso",
@@ -2376,6 +2400,14 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 189, de 11 de maio de 2026",
+      "ementa": "realização operação tapa buraco nas últimas quadras da rua Olavo Ribeiro da Silva, descendo a OAB.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12889/indicacao-n-189-de-11-de-maio-de-2026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 187, de 11 de maio de 2026",
       "ementa": "os procedimentos necessários visando à instalação de um container de lixo nas proximidades da Cadeia Pública de Ibaiti, com o objetivo de garantir o adequado acondicionamento dos resíduos, a melhoria das condições de higiene e limpeza do local e a preservação da saúde pública.",
       "status": "Aprovado",
@@ -2388,14 +2420,6 @@ window.RX = {
       "ementa": "patrolamento e cascalhamento das estradas rurais do Bairro Thomaz, garantindo melhores condições de tráfego, segurança aos moradores e escoamento adequado da produção agrícola local.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12888/indicacao-n-188-de-11-de-maio-de-2026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 189, de 11 de maio de 2026",
-      "ementa": "realização operação tapa buraco nas últimas quadras da rua Olavo Ribeiro da Silva, descendo a OAB.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12889/indicacao-n-189-de-11-de-maio-de-2026"
     },
     {
       "autor": "César Tropesso",
@@ -2448,10 +2472,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 158, de 26/03/2026",
-      "ementa": "INDICAÇÃO, para que determine ao setor competente Indicação a solda nas duas traves da quadra de esportes do DER.",
+      "titulo": "INDICAÇÃO DE Nº 165, de 30/03/2026",
+      "ementa": "implantação de lombada na Avenida Governador Paulo Cruz Pimentel, em frente à Academia Gracie Barra.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12673/indicacao-n-158-de-26032026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12706/indicacao-de-n-165-de-30032026"
     },
     {
       "autor": "César Tropesso",
@@ -2464,10 +2488,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 165, de 30/03/2026",
-      "ementa": "implantação de lombada na Avenida Governador Paulo Cruz Pimentel, em frente à Academia Gracie Barra.",
+      "titulo": "INDICAÇÃO Nº 158, de 26/03/2026",
+      "ementa": "INDICAÇÃO, para que determine ao setor competente Indicação a solda nas duas traves da quadra de esportes do DER.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12706/indicacao-de-n-165-de-30032026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12673/indicacao-n-158-de-26032026"
     },
     {
       "autor": "César Tropesso",
@@ -2480,10 +2504,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 147, de 18/03/2026",
-      "ementa": "roçada e limpeza dos terrenos institucionais localizados em frente ao Colégio Seiji Hatanda.",
+      "titulo": "INDICAÇÃO Nº 146, de 18/03/2026",
+      "ementa": "recuperação da malha asfáltica na Rua Pedro José de Quadros, próximo ao Colégio Cívico-Militar Júlio Farah",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12618/indicacao-n-147-de-18032026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12617/indicacao-n-146-de-18032026"
     },
     {
       "autor": "César Tropesso",
@@ -2496,18 +2520,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 145, de 18/03/2026",
-      "ementa": "roçada e limpeza na rotatória da Rua Margarida Franklin Gonçalves, sentido São José/Edmundo de Carvalho",
+      "titulo": "INDICAÇÃO Nº 147, de 18/03/2026",
+      "ementa": "roçada e limpeza dos terrenos institucionais localizados em frente ao Colégio Seiji Hatanda.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12616/indicacao-n-145-de-18032026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 146, de 18/03/2026",
-      "ementa": "recuperação da malha asfáltica na Rua Pedro José de Quadros, próximo ao Colégio Cívico-Militar Júlio Farah",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12617/indicacao-n-146-de-18032026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12618/indicacao-n-147-de-18032026"
     },
     {
       "autor": "César Tropesso",
@@ -2520,10 +2536,18 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 140 de 12/03/2026",
-      "ementa": "instalação de placa de preferência na rotatória da Avenida do DER, nas proximidades do DETRAN, no Município de Ibaiti.",
+      "titulo": "INDICAÇÃO Nº 145, de 18/03/2026",
+      "ementa": "roçada e limpeza na rotatória da Rua Margarida Franklin Gonçalves, sentido São José/Edmundo de Carvalho",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12508/indicacao-n-140-de-12032026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12616/indicacao-n-145-de-18032026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 142 de 12/03/2026",
+      "ementa": "container para coleta de lixo na saída do Sítio Boa Sorte, aproximadamente 1 km após o britador, na zona rural do Município de Ibaiti.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12510/indicacao-n-142-de-12032026"
     },
     {
       "autor": "César Tropesso",
@@ -2536,10 +2560,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 142 de 12/03/2026",
-      "ementa": "container para coleta de lixo na saída do Sítio Boa Sorte, aproximadamente 1 km após o britador, na zona rural do Município de Ibaiti.",
+      "titulo": "INDICAÇÃO Nº 140 de 12/03/2026",
+      "ementa": "instalação de placa de preferência na rotatória da Avenida do DER, nas proximidades do DETRAN, no Município de Ibaiti.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12510/indicacao-n-142-de-12032026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12508/indicacao-n-140-de-12032026"
     },
     {
       "autor": "César Tropesso",
@@ -2568,14 +2592,6 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 134, de 04/03/2026",
-      "ementa": "cascalhamento e roçada no final da Rua João Gomes, nas proximidades da chácara do Senhor Celsão.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12461/indicacao-n-134-de-04032026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 133, de 04/03/2026",
       "ementa": "instalação de iluminação pública e traves de futebol na quadra localizada atrás da UBS do Bairro Jardim Paineiras.",
       "status": "Aprovado",
@@ -2584,10 +2600,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 118, de 25/02/2026",
-      "ementa": "realização de roçada e limpeza no Bairro Jardim Pérola.",
+      "titulo": "INDICAÇÃO Nº 134, de 04/03/2026",
+      "ementa": "cascalhamento e roçada no final da Rua João Gomes, nas proximidades da chácara do Senhor Celsão.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12393/indicacao-de-n-118-de-25022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12461/indicacao-n-134-de-04032026"
     },
     {
       "autor": "César Tropesso",
@@ -2596,6 +2612,14 @@ window.RX = {
       "ementa": "realização lombada em frente ao bar do seu Vicente, na rua Principal.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12392/indicacao-de-n-117-de-25022026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 118, de 25/02/2026",
+      "ementa": "realização de roçada e limpeza no Bairro Jardim Pérola.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12393/indicacao-de-n-118-de-25022026"
     },
     {
       "autor": "César Tropesso",
@@ -2616,6 +2640,22 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 07 DE 29/01/2026",
+      "ementa": "roçada nas margens da Rodovia Municipal José Santiago, acesso ao Distrito da Amorinha.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12162/indicacao-07-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 09 DE 29/01/2026",
+      "ementa": "operação tapa-buracos na parte alta da cidade, bairro São Judas Tadeu (Caixa d’Água).",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12164/indicacao-09-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 08 DE 29/01/2026",
       "ementa": "desbaste de galhos e roçada na estrada principal de acesso ao Distrito de Euzébio de Oliveira.",
       "status": "Aprovado",
@@ -2632,18 +2672,42 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 04 DE 29/01/2026",
-      "ementa": "patrolamento e cascalhamento das estradas rurais da Fazendinha",
+      "titulo": "INDICAÇÃO 05 DE 29/01/2026",
+      "ementa": "patrolamento e cascalhamento das estradas rurais do P.A. Vale Verde, Santa Laura, Euzébio de Oliveira, Ponte de Ferro e Laranjal.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12159/indicacao-04-de-29012026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12160/indicacao-05-de-29012026"
     },
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 13 DE 29/01/2026",
-      "ementa": "roçada na academia ao ar livre do Distrito da Amorinha.",
+      "titulo": "INDICAÇÃO 06 DE 29/01/2026",
+      "ementa": "reforma da ponte localizada no Banco da Terra, sentido Matida – Vassoural.",
+      "status": "Indicação 06Retirado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12161/indicacao-06-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 10 DE 29/01/2026",
+      "ementa": "recolocação da iluminação na pista de caminhada da parte alta da cidade.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12168/indicacao-13-de-29012026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12165/indicacao-10-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 14 DE 29/01/2026",
+      "ementa": "implantação de um parque infantil no Distrito de Euzébio de Oliveira.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12169/indicacao-14-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
+      "ementa": "revitalização da Rua Tertuliano Moura.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
     },
     {
       "autor": "César Tropesso",
@@ -2652,6 +2716,30 @@ window.RX = {
       "ementa": "patrolamento e o cascalhamento de todas as ruas do Bairro Jardim Califórnia, visando melhores condições de tráfego e segurança aos moradores.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12172/indicacao-17-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 02 de 29/01/2026",
+      "ementa": "patrolamento e cascalhamento na Rua Cícero Lopes.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12157/indicacao-n-02-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 12 DE 29/11/2026",
+      "ementa": "pintura das faixas de pedestres na Avenida Arnaldo Fraivo Busato.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12167/indicacao-12-de-29112026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 18 DE 29/01/2026",
+      "ementa": "colocação de traves e redes na quadra esportiva localizada na parte alta do Conjunto Habitacional João Edmundo de Carvalho, com o objetivo de incentivar a prática esportiva e o lazer da comunidade.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12173/indicacao-18-de-29012026"
     },
     {
       "autor": "César Tropesso",
@@ -2668,6 +2756,14 @@ window.RX = {
       "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 16 DE 29/01/2026",
+      "ementa": "reforma do campo de futebol do Distrito da Amorinha.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12171/indicacao-16-de-29012026"
     },
     {
       "autor": "César Tropesso",
@@ -2696,6 +2792,22 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 04 DE 29/01/2026",
+      "ementa": "patrolamento e cascalhamento das estradas rurais da Fazendinha",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12159/indicacao-04-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 13 DE 29/01/2026",
+      "ementa": "roçada na academia ao ar livre do Distrito da Amorinha.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12168/indicacao-13-de-29012026"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 15 DE 29/01/2026",
       "ementa": "implantação do Projeto “Meu Campinho” e academia da terceira idade no Distrito de Euzébio de Oliveira.",
       "status": "Aprovado",
@@ -2708,94 +2820,6 @@ window.RX = {
       "ementa": "reforma do parquinho ao lado do Ginásio de Esportes Petezão.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12166/indicacao-11-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 07 DE 29/01/2026",
-      "ementa": "roçada nas margens da Rodovia Municipal José Santiago, acesso ao Distrito da Amorinha.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12162/indicacao-07-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 02 de 29/01/2026",
-      "ementa": "patrolamento e cascalhamento na Rua Cícero Lopes.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12157/indicacao-n-02-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
-      "ementa": "revitalização da Rua Tertuliano Moura.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 05 DE 29/01/2026",
-      "ementa": "patrolamento e cascalhamento das estradas rurais do P.A. Vale Verde, Santa Laura, Euzébio de Oliveira, Ponte de Ferro e Laranjal.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12160/indicacao-05-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 14 DE 29/01/2026",
-      "ementa": "implantação de um parque infantil no Distrito de Euzébio de Oliveira.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12169/indicacao-14-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 10 DE 29/01/2026",
-      "ementa": "recolocação da iluminação na pista de caminhada da parte alta da cidade.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12165/indicacao-10-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 06 DE 29/01/2026",
-      "ementa": "reforma da ponte localizada no Banco da Terra, sentido Matida – Vassoural.",
-      "status": "Indicação 06Retirado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12161/indicacao-06-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 18 DE 29/01/2026",
-      "ementa": "colocação de traves e redes na quadra esportiva localizada na parte alta do Conjunto Habitacional João Edmundo de Carvalho, com o objetivo de incentivar a prática esportiva e o lazer da comunidade.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12173/indicacao-18-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 09 DE 29/01/2026",
-      "ementa": "operação tapa-buracos na parte alta da cidade, bairro São Judas Tadeu (Caixa d’Água).",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12164/indicacao-09-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 16 DE 29/01/2026",
-      "ementa": "reforma do campo de futebol do Distrito da Amorinha.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12171/indicacao-16-de-29012026"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 12 DE 29/11/2026",
-      "ementa": "pintura das faixas de pedestres na Avenida Arnaldo Fraivo Busato.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12167/indicacao-12-de-29112026"
     },
     {
       "autor": "César Tropesso",
@@ -2840,10 +2864,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 295-2025",
-      "ementa": "construção de vestiários,  melhorias na iluminação no campo de futebol do Distrito da Amorinha",
+      "titulo": "INDICAÇÃO Nº 294-2025",
+      "ementa": "implantação de um campo de futebol sintético e um parquinho infantil no Distrito do Euzébio de Oliveira",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11044/indicacao-n-295-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11043/indicacao-n-294-2025"
     },
     {
       "autor": "César Tropesso",
@@ -2856,10 +2880,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 294-2025",
-      "ementa": "implantação de um campo de futebol sintético e um parquinho infantil no Distrito do Euzébio de Oliveira",
+      "titulo": "INDICAÇÃO Nº 295-2025",
+      "ementa": "construção de vestiários,  melhorias na iluminação no campo de futebol do Distrito da Amorinha",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11043/indicacao-n-294-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11044/indicacao-n-295-2025"
     },
     {
       "autor": "César Tropesso",
@@ -2880,14 +2904,6 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 269-2025",
-      "ementa": "compra dos equipamentos de  vídeo endoscopia flexível (sistema de vídeo-endoscopia digestiva, ou colonoscopia ou duodenoscopia ou gastroscopia ou broncoscopia, sistema de vídeo endoscópio ou ureteroscópio flexível) para o Sistema Municipal de Saúde",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10883/indicacao-n-269-2025"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 273-2025",
       "ementa": "patrolamento e cascalhamento das estradas da Santa Laura, Lambari, Laranjal e Ponte de Ferro",
       "status": "Aprovado",
@@ -2904,6 +2920,14 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 272-2025",
+      "ementa": "para que seja disponibilizada um linha de transporte para os moradores que moram no distrito de Euzébio de Oliveira.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10886/indicacao-n-272-2025"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 274-2025",
       "ementa": "para seja colocado uma lixeira e instalação de uma caixa d’água, como também a manutenção dos banheiros, da pia e do fogão no projeto Piá",
       "status": "Aprovado",
@@ -2912,10 +2936,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 272-2025",
-      "ementa": "para que seja disponibilizada um linha de transporte para os moradores que moram no distrito de Euzébio de Oliveira.",
+      "titulo": "INDICAÇÃO Nº 269-2025",
+      "ementa": "compra dos equipamentos de  vídeo endoscopia flexível (sistema de vídeo-endoscopia digestiva, ou colonoscopia ou duodenoscopia ou gastroscopia ou broncoscopia, sistema de vídeo endoscópio ou ureteroscópio flexível) para o Sistema Municipal de Saúde",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10886/indicacao-n-272-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10883/indicacao-n-269-2025"
     },
     {
       "autor": "César Tropesso",
@@ -2944,14 +2968,6 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 237-2025",
-      "ementa": "Os Vereadores que esta subscrevem, requerem que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja feito um centro recreativo e esportivo na praça Júlio Faráh.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10603/indicacao-n-237-2025"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 240-2025",
       "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja retirado uma guia em excesso na Av. Fernandina do Amaral Gentile próximo ao nº 460.",
       "status": "Aprovado",
@@ -2960,18 +2976,18 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 230-2025",
-      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento para que seja estudada a possibilidade de se destinar um espaço na praça Júlio Farah para a prática do basquete 3x3, com a colocação de marcações e uma tabela de basquete.",
+      "titulo": "INDICAÇÃO Nº 237-2025",
+      "ementa": "Os Vereadores que esta subscrevem, requerem que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja feito um centro recreativo e esportivo na praça Júlio Faráh.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10560/indicacao-n-230-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10603/indicacao-n-237-2025"
     },
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 211-2025",
-      "ementa": "O Vereador que esta subscreve, nos termos do art. 95 do Regimento Interno desta Casa Legislativa, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito indicação para que junto da Secretaria competente seja realizado a roçada das margens da estrada que dá acesso ao Distrito do Eusébio de Oliveira.",
+      "titulo": "INDICAÇÃO Nº 230-2025",
+      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento para que seja estudada a possibilidade de se destinar um espaço na praça Júlio Farah para a prática do basquete 3x3, com a colocação de marcações e uma tabela de basquete.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10379/indicacao-n-211-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10560/indicacao-n-230-2025"
     },
     {
       "autor": "César Tropesso",
@@ -2992,26 +3008,18 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 211-2025",
+      "ementa": "O Vereador que esta subscreve, nos termos do art. 95 do Regimento Interno desta Casa Legislativa, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito indicação para que junto da Secretaria competente seja realizado a roçada das margens da estrada que dá acesso ao Distrito do Eusébio de Oliveira.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10379/indicacao-n-211-2025"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 201-2025",
       "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se feito a reforma dos brinquedos e do banheiro do parquinho das crianças ao lado do Ginásio de Esporte Petezão.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10303/indicacao-n-201-2025"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 195-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para seja estudo da viabilidade de mudança do local do ponto de ônibus para o meio da quadra do alto da Rua Ver. Pedro Bueno Sobrinho próximo a Mercearia Pérola",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10263/indicacao-n-195-2025"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 194-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para seja feito roçada das margens da UBS Maria Zoráide Diniz de Mello no Distrito da Amorinha",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10262/indicacao-n-194-2025"
     },
     {
       "autor": "César Tropesso",
@@ -3032,10 +3040,18 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 171-2025",
-      "ementa": "Os Vereadores subscreventes, requerem que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a colocação de lombada de 2 (duas) na Rua Manoel de Moura Bueno uma próxima ao Mercado Vovô João e outra próxima ao WSom.",
+      "titulo": "INDICAÇÃO Nº 194-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para seja feito roçada das margens da UBS Maria Zoráide Diniz de Mello no Distrito da Amorinha",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10238/indicacao-n-171-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10262/indicacao-n-194-2025"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 195-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para seja estudo da viabilidade de mudança do local do ponto de ônibus para o meio da quadra do alto da Rua Ver. Pedro Bueno Sobrinho próximo a Mercearia Pérola",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10263/indicacao-n-195-2025"
     },
     {
       "autor": "César Tropesso",
@@ -3048,18 +3064,26 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 170-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o patrolamento e cascalhamento descendo a Rua Clemente Baun esquina com a Rua Laurentino de Oliveira no bairro Gralha Azul.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10237/indicacao-n-170-2025"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 172-2025",
       "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a limpeza, patrolamento e cascalhamento da Rua Maria Belão.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10239/indicacao-n-172-2025"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 171-2025",
+      "ementa": "Os Vereadores subscreventes, requerem que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça a colocação de lombada de 2 (duas) na Rua Manoel de Moura Bueno uma próxima ao Mercado Vovô João e outra próxima ao WSom.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10238/indicacao-n-171-2025"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 170-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o patrolamento e cascalhamento descendo a Rua Clemente Baun esquina com a Rua Laurentino de Oliveira no bairro Gralha Azul.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10237/indicacao-n-170-2025"
     },
     {
       "autor": "César Tropesso",
@@ -3120,14 +3144,6 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 135/2025",
-      "ementa": "REPAROS DE CALÇAMENTO  NAS ESQUINAS DAS RUAS HERMELINDO MARODIN COM A RUA PAULO OTÍLIO NO BAIRRO SÃO CRISTÓVÃO",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10132/indicacao-n-1352025"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 140/2025",
       "ementa": "CONCERTO DE CALÇAMENTO EM PEDRA IRREGULAR NA RUA LEVI DE MOURA BUENO, PRÓXIMO A ESQUINA DA RUA ÂNGELO ZANINETI, BAIRRO PÉROLA",
       "status": "Aprovado",
@@ -3140,6 +3156,14 @@ window.RX = {
       "ementa": "REALIZAÇÃO DAS HORAS ATIVIDADES DOS PROFESSORES EM DOMICILIO",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10133/indicacao-n-1382025"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 135/2025",
+      "ementa": "REPAROS DE CALÇAMENTO  NAS ESQUINAS DAS RUAS HERMELINDO MARODIN COM A RUA PAULO OTÍLIO NO BAIRRO SÃO CRISTÓVÃO",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10132/indicacao-n-1352025"
     },
     {
       "autor": "César Tropesso",
@@ -3216,10 +3240,10 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 41/2025",
-      "ementa": "ROÇADA E LIMPEZA DA ENTRADA DE ACESSO E DE TODAS AS RUAS DO DISTRITO DE EUZÉBIO DE OLIVEIRA",
+      "titulo": "Indicação nº 43/2025",
+      "ementa": "LOMBADA NA RUA JÚLIO BARBOSA RIBAS",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10040/indicacao-n-412025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10042/indicacao-n-432025"
     },
     {
       "autor": "César Tropesso",
@@ -3232,18 +3256,18 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 43/2025",
-      "ementa": "LOMBADA NA RUA JÚLIO BARBOSA RIBAS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10042/indicacao-n-432025"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 42/2025",
       "ementa": "CONSERTO EM ALGUNS PONTOS DO CALÇAMENTO EM PEDRA IRREGULAR DO DISTRITO DE EUZÉBIO DE OLIVEIRA",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10041/indicacao-n-422025"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 41/2025",
+      "ementa": "ROÇADA E LIMPEZA DA ENTRADA DE ACESSO E DE TODAS AS RUAS DO DISTRITO DE EUZÉBIO DE OLIVEIRA",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10040/indicacao-n-412025"
     },
     {
       "autor": "César Tropesso",
@@ -3319,6 +3343,14 @@ window.RX = {
     },
     {
       "autor": "César Tropesso",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
+    },
+    {
+      "autor": "César Tropesso",
       "tipo": "Indicação / Proposição",
       "titulo": "PROJETO DE RESOLUÇÃO Nº 010 DE 2026",
       "ementa": "Dispõe sobre a abertura de Crédito Adicional Suplementar por Anulação Parcial de Dotação no Orçamento da Câmara Municipal de Ibaiti para o exercício de 2026",
@@ -3346,7 +3378,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -3440,22 +3472,6 @@ window.RX = {
     {
       "autor": "César Tropesso",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 010/2025",
-      "ementa": "Concede o Título de Cidadão Honorário aos Ilustres Cidadãos.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4356/projeto-de-lei-n-0102025-5"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 008/2025",
-      "ementa": "Concede o Título de Cidadão honorário aos ilustres cidadãos.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4354/projeto-de-lei-n-0082025-5"
-    },
-    {
-      "autor": "César Tropesso",
-      "tipo": "Moção / Homenagem",
       "titulo": "PROJETO DE LEI Nº 009/2025",
       "ementa": "Concede o Título de Cidadão Benemérito aos ilustres cidadãos.",
       "status": "Em tramitação",
@@ -3468,6 +3484,22 @@ window.RX = {
       "ementa": "Concede o Título de Honra ao Mérito aos ilustres cidadãos.",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/4353/projeto-de-lei-n-0072025-5"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Moção / Homenagem",
+      "titulo": "PROJETO DE LEI Nº 008/2025",
+      "ementa": "Concede o Título de Cidadão honorário aos ilustres cidadãos.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4354/projeto-de-lei-n-0082025-5"
+    },
+    {
+      "autor": "César Tropesso",
+      "tipo": "Moção / Homenagem",
+      "titulo": "PROJETO DE LEI Nº 010/2025",
+      "ementa": "Concede o Título de Cidadão Honorário aos Ilustres Cidadãos.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4356/projeto-de-lei-n-0102025-5"
     },
     {
       "autor": "César Tropesso",
@@ -3496,10 +3528,10 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
-      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
+      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Dudu",
@@ -3520,10 +3552,10 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
-      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
+      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Dudu",
@@ -3552,18 +3584,18 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 178, de 21/04/2026",
-      "ementa": "desenvolvimento de projeto de modernização do sistema de estacionamento rotativo pago, Zona Azul, a fim de que a cobrança seja efetivada por meio de sistema eletrônico informatizado e paquímetros multivagas.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12796/indicacao-n-178-de-21042026"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 177, de 21/04/2026",
       "ementa": "realizados reparos na fiação elétrica e manutenção da iluminação pública na pista da parte alta, tendo em vista que diversos pontos encontram-se com a iluminação apagada, neste Município.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12795/indicacao-n-177-de-21042026"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 178, de 21/04/2026",
+      "ementa": "desenvolvimento de projeto de modernização do sistema de estacionamento rotativo pago, Zona Azul, a fim de que a cobrança seja efetivada por meio de sistema eletrônico informatizado e paquímetros multivagas.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12796/indicacao-n-178-de-21042026"
     },
     {
       "autor": "Dudu",
@@ -3592,6 +3624,14 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 126, de 05/03/2026",
+      "ementa": "realização de limpeza da área institucional do Loteamento Serra Dourada.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12453/indicacao-n-126-de-05032026"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 125, de 05/03/2026",
       "ementa": "realização de reparos no asfalto e o conserto da tampa da rede pluvial na Rua Antônio de Oliveira Lima, esquina com a Rua Emílio de Moraes, próximo ao Mãe Rainha.",
       "status": "Em tramitação",
@@ -3616,14 +3656,6 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 126, de 05/03/2026",
-      "ementa": "realização de limpeza da área institucional do Loteamento Serra Dourada.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12453/indicacao-n-126-de-05032026"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 127, de 05/03/2026",
       "ementa": "realização de limpeza das ruas, da pista de caminhada e das áreas institucionais do Loteamento Araucária I e II, próximo ao Bairro Dr. Ibaiti.",
       "status": "Aprovado",
@@ -3632,18 +3664,18 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 115, de 25/02/2026",
-      "ementa": "realização de reparos no asfalto da Rua Francelina Joana de Jesus, nas proximidades da COHAPAR",
+      "titulo": "INDICAÇÃO DE Nº 113, de 25/02/2026",
+      "ementa": "desobstrução da rede de água pluvial na esquina da Rua Ananias Costa com a Rua Antônio de Moura Bueno, em frente ao material de construção do Leonildo, Centro, no Município de Ibaiti.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12390/indicacao-de-n-115-de-25022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12388/indicacao-de-n-113-de-25022026"
     },
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 116, de 25/02/2026",
-      "ementa": "realização de limpeza e manutenção do canteiro central do Loteamento Jardim Carolina e das ruas adjacentes.",
+      "titulo": "INDICAÇÃO DE Nº 115, de 25/02/2026",
+      "ementa": "realização de reparos no asfalto da Rua Francelina Joana de Jesus, nas proximidades da COHAPAR",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12391/indicacao-de-n-116-de-25022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12390/indicacao-de-n-115-de-25022026"
     },
     {
       "autor": "Dudu",
@@ -3664,10 +3696,10 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 113, de 25/02/2026",
-      "ementa": "desobstrução da rede de água pluvial na esquina da Rua Ananias Costa com a Rua Antônio de Moura Bueno, em frente ao material de construção do Leonildo, Centro, no Município de Ibaiti.",
+      "titulo": "INDICAÇÃO DE Nº 116, de 25/02/2026",
+      "ementa": "realização de limpeza e manutenção do canteiro central do Loteamento Jardim Carolina e das ruas adjacentes.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12388/indicacao-de-n-113-de-25022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12391/indicacao-de-n-116-de-25022026"
     },
     {
       "autor": "Dudu",
@@ -3680,26 +3712,10 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 30 DE 29/01/2026",
-      "ementa": "reforma do parquinho ao lado da praça Júlio Farah.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12185/indicacao-30-de-29012026"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 27 de 29/01/2026",
       "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 45 DE 29/01/2026",
-      "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
     },
     {
       "autor": "Dudu",
@@ -3716,6 +3732,22 @@ window.RX = {
       "ementa": "Projeto de Lei que torne ponto facultativo o dia do Aniversário de todos os Servidores Públicos Municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12181/indicacao-26-de-29012026"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 30 DE 29/01/2026",
+      "ementa": "reforma do parquinho ao lado da praça Júlio Farah.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12185/indicacao-30-de-29012026"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 45 DE 29/01/2026",
+      "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
     },
     {
       "autor": "Dudu",
@@ -3808,18 +3840,18 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 250-2025",
-      "ementa": "Instalação de uma horta comunitária junto com a cozinha comunitária, no centro de distribuição",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10753/indicacao-n-250-2025"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 251-2025",
       "ementa": "contratação de mais um profissional de pilates destinadas ao grupo da Melhor Idade, e a aquisição de novos equipamentos.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10754/indicacao-n-251-2025"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 250-2025",
+      "ementa": "Instalação de uma horta comunitária junto com a cozinha comunitária, no centro de distribuição",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10753/indicacao-n-250-2025"
     },
     {
       "autor": "Dudu",
@@ -3912,18 +3944,18 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 145/2025",
-      "ementa": "CONSERTO DE COMPRESSOR DE AR ODONTOLÓGICO DA UBS AIRTON FERREIRA DE MELLO, TRANSFERTIR O TRATAMENTO ODONTOLÓGICO DESTA ÁREA",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10157/indicacao-n-1452025"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 146/2025",
       "ementa": "MANUTENÇÃO PREDIAL NA UBS AIRTON FERREIRA DE MELLO",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10158/indicacao-n-1462025"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 145/2025",
+      "ementa": "CONSERTO DE COMPRESSOR DE AR ODONTOLÓGICO DA UBS AIRTON FERREIRA DE MELLO, TRANSFERTIR O TRATAMENTO ODONTOLÓGICO DESTA ÁREA",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10157/indicacao-n-1452025"
     },
     {
       "autor": "Dudu",
@@ -3984,6 +4016,14 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 50/2025",
+      "ementa": "IMPLANTAÇÃO DE SINALIZAÇÃO HORIZONTAL NAS VIAS PÚBLICAS DO JARDIM CAROLINA",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10050/indicacao-n-502025"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 52/2025",
       "ementa": "SINALIZAÇÃO HORIZONTAL NO ENCONTRO DAS AVENIDAS TERTULIANO DE MOURA BUENO E ALICE PEREIRA GOULART",
       "status": "Aprovado",
@@ -4016,26 +4056,10 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 50/2025",
-      "ementa": "IMPLANTAÇÃO DE SINALIZAÇÃO HORIZONTAL NAS VIAS PÚBLICAS DO JARDIM CAROLINA",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10050/indicacao-n-502025"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 51/2025",
       "ementa": "INSTALAÇÃO DE UM PARQUINHO INFANTIL NO BAIRRO CIDADE ALTA",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10051/indicacao-n-512025"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 07/2025",
-      "ementa": "Lombada na Rua Prest. Costa e Silva",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9951/indicacao-n-072025"
     },
     {
       "autor": "Dudu",
@@ -4048,10 +4072,10 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 18/2025",
-      "ementa": "VALE ALIMENTAÇÃO",
+      "titulo": "Indicação nº 07/2025",
+      "ementa": "Lombada na Rua Prest. Costa e Silva",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9967/indicacao-n-182025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9951/indicacao-n-072025"
     },
     {
       "autor": "Dudu",
@@ -4063,11 +4087,27 @@ window.RX = {
     },
     {
       "autor": "Dudu",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 18/2025",
+      "ementa": "VALE ALIMENTAÇÃO",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9967/indicacao-n-182025"
+    },
+    {
+      "autor": "Dudu",
       "tipo": "Requerimento",
       "titulo": "REQUERIMENTO 01-2025",
       "ementa": "Os Vereadores subscrevestes, requer nos termos dos artigos 97, §3º inciso VI e 179 do Regimento Interno, sejam ao Prefeito Municipal e ao Departamento de Obras o encaminhamento a esta Casa de Legislativa o cronograma de serviços das estradas rurais dos bairros e distritos do Município de Ibaiti.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10317/requerimento-01-2025"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
     },
     {
       "autor": "Dudu",
@@ -4098,7 +4138,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -4216,18 +4256,18 @@ window.RX = {
     {
       "autor": "Dudu",
       "tipo": "Moção / Homenagem",
-      "titulo": "PROJETO DE LEI Nº 009/2025",
-      "ementa": "Concede o Título de Cidadão Benemérito aos ilustres cidadãos.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4355/projeto-de-lei-n-0092025-5"
-    },
-    {
-      "autor": "Dudu",
-      "tipo": "Moção / Homenagem",
       "titulo": "PROJETO DE LEI Nº 010/2025",
       "ementa": "Concede o Título de Cidadão Honorário aos Ilustres Cidadãos.",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/4356/projeto-de-lei-n-0102025-5"
+    },
+    {
+      "autor": "Dudu",
+      "tipo": "Moção / Homenagem",
+      "titulo": "PROJETO DE LEI Nº 009/2025",
+      "ementa": "Concede o Título de Cidadão Benemérito aos ilustres cidadãos.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4355/projeto-de-lei-n-0092025-5"
     },
     {
       "autor": "Dudu",
@@ -4264,10 +4304,10 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
-      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
+      "titulo": "INDICAÇÃO Nº 204 de 25 de maio de 2026",
+      "ementa": "instalação de uma lombada em frente à Escola Zacarias, localizada no bairro Euzébio de Oliveira, neste município, visando proporcionar maior segurança aos alunos, pais, servidores e demais pedestres que transitam pelo local.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12957/indicacao-n-204-de-25-de-maio-de-2026"
     },
     {
       "autor": "Marli",
@@ -4280,10 +4320,10 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 205 de 25 de maio de 2026",
-      "ementa": "instalação de uma caixa de lixo na entrada do Bairro Campinhos, neste município, visando proporcionar melhores condições de limpeza urbana e descarte adequado de resíduos pela população local.",
+      "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
+      "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12958/indicacao-n-205-de-25-de-maio-de-2026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Marli",
@@ -4296,10 +4336,10 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 204 de 25 de maio de 2026",
-      "ementa": "instalação de uma lombada em frente à Escola Zacarias, localizada no bairro Euzébio de Oliveira, neste município, visando proporcionar maior segurança aos alunos, pais, servidores e demais pedestres que transitam pelo local.",
+      "titulo": "INDICAÇÃO Nº 205 de 25 de maio de 2026",
+      "ementa": "instalação de uma caixa de lixo na entrada do Bairro Campinhos, neste município, visando proporcionar melhores condições de limpeza urbana e descarte adequado de resíduos pela população local.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12957/indicacao-n-204-de-25-de-maio-de-2026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12958/indicacao-n-205-de-25-de-maio-de-2026"
     },
     {
       "autor": "Marli",
@@ -4312,14 +4352,6 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 167, de 09/04/2026",
-      "ementa": "implantação de poço artesiano no Assentamento Planalto",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12758/indicacao-n-167-de-09042026"
-    },
-    {
-      "autor": "Marli",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 168, de 09/04/2026",
       "ementa": "médico especializado nas áreas de Pediatria e Ginecologia, pelo período mínimo de 15 (quinze) dias por mês, no Posto de Saúde do Bairro Campinho,",
       "status": "Aprovado",
@@ -4328,10 +4360,26 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 167, de 09/04/2026",
+      "ementa": "implantação de poço artesiano no Assentamento Planalto",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12758/indicacao-n-167-de-09042026"
+    },
+    {
+      "autor": "Marli",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 160, de 26 de março de 2026",
       "ementa": "realizada atividade itinerante do CRAS, com atendimento periódico nos distritos do município, visando ampliar o acesso da população aos serviços socioassistenciais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12675/indicacao-n-160-de-26-de-marco-de-2026"
+    },
+    {
+      "autor": "Marli",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 119, de 27/02/2026",
+      "ementa": "realização da troca da grama do campo de futebol do Bairro Campinhos.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12394/indicacao-de-n-119-de-27022026"
     },
     {
       "autor": "Marli",
@@ -4360,10 +4408,10 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 119, de 27/02/2026",
-      "ementa": "realização da troca da grama do campo de futebol do Bairro Campinhos.",
+      "titulo": "INDICAÇÃO DE Nº 100 de 19/02/2026",
+      "ementa": "estudo técnico e providências necessárias para a implantação de um CAPS – Centro de Atenção Psicossocial – no Município.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12394/indicacao-de-n-119-de-27022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12286/indicacao-de-n-100-de-19022026"
     },
     {
       "autor": "Marli",
@@ -4372,14 +4420,6 @@ window.RX = {
       "ementa": "operação tapa-buracos em todas as ruas do Bairro Oscar Arieta Negrão.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12287/indicacao-de-n-101-de-19022026"
-    },
-    {
-      "autor": "Marli",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 100 de 19/02/2026",
-      "ementa": "estudo técnico e providências necessárias para a implantação de um CAPS – Centro de Atenção Psicossocial – no Município.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12286/indicacao-de-n-100-de-19022026"
     },
     {
       "autor": "Marli",
@@ -4400,14 +4440,6 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 65 DE 05/02/2026",
-      "ementa": "patrolamento da estrada do Areião.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12221/indicacao-65-de-05022026"
-    },
-    {
-      "autor": "Marli",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 64 DE 05/02/2026",
       "ementa": "substituição das lâmpadas convencionais por lâmpadas de LED na iluminação pública do Distrito do campinhos.",
       "status": "Aprovado",
@@ -4416,18 +4448,10 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
-      "ementa": "revitalização da Rua Tertuliano Moura.",
+      "titulo": "INDICAÇÃO 65 DE 05/02/2026",
+      "ementa": "patrolamento da estrada do Areião.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
-    },
-    {
-      "autor": "Marli",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 47 DE 29/01/2026",
-      "ementa": "realizada a limpeza de todas as bocas de lobo no Distrito do Campinhos.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12202/indicacao-47-de-29012026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12221/indicacao-65-de-05022026"
     },
     {
       "autor": "Marli",
@@ -4440,6 +4464,22 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 26 DE 29/01/2026",
+      "ementa": "Projeto de Lei que torne ponto facultativo o dia do Aniversário de todos os Servidores Públicos Municipais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12181/indicacao-26-de-29012026"
+    },
+    {
+      "autor": "Marli",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
+      "ementa": "revitalização da Rua Tertuliano Moura.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
+    },
+    {
+      "autor": "Marli",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 27 de 29/01/2026",
       "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
       "status": "Aprovado",
@@ -4448,10 +4488,10 @@ window.RX = {
     {
       "autor": "Marli",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 26 DE 29/01/2026",
-      "ementa": "Projeto de Lei que torne ponto facultativo o dia do Aniversário de todos os Servidores Públicos Municipais.",
+      "titulo": "INDICAÇÃO 47 DE 29/01/2026",
+      "ementa": "realizada a limpeza de todas as bocas de lobo no Distrito do Campinhos.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12181/indicacao-26-de-29012026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12202/indicacao-47-de-29012026"
     },
     {
       "autor": "Marli",
@@ -4831,6 +4871,14 @@ window.RX = {
     },
     {
       "autor": "Marli",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
+    },
+    {
+      "autor": "Marli",
       "tipo": "Indicação / Proposição",
       "titulo": "PROJETO DE RESOLUÇÃO Nº 010 DE 2026",
       "ementa": "Dispõe sobre a abertura de Crédito Adicional Suplementar por Anulação Parcial de Dotação no Orçamento da Câmara Municipal de Ibaiti para o exercício de 2026",
@@ -4858,7 +4906,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -5016,14 +5064,6 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
-      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 201 de 25 de maio de 2026",
       "ementa": "serviço de controle e combate às formigas na Praça Júlio Farah, tendo em vista a grande proliferação dos insetos no local, causando transtornos aos frequentadores e à população que utiliza diariamente o espaço público.",
       "status": "Aprovado",
@@ -5039,43 +5079,19 @@ window.RX = {
     },
     {
       "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
+      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+    },
+    {
+      "autor": "Tadeu Melancia",
       "tipo": "Moção / Homenagem",
       "titulo": "MOÇÃO DE APLAUSOS Nº 02, DE 13 DE MAIO DE 2026",
       "ementa": "MOÇÃO DE APLAUSOS Nº 02, DE 13 DE MAIO DE 2026",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12935/mocao-de-aplausos-n-02-de-13-de-maio-de-2026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 71 DE 19/02/2026",
-      "ementa": "roçada no campo, podas das árvores e retirada de galhos no Bairro Patrimônio do Café.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12246/indicacao-n-71-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 72 de 19/02/2026",
-      "ementa": "patrolamento e cascalhamento na Vila Rural Ananias Costa, no Bairro Patrimônio do Café.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12247/indicacao-de-n-72-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 73 de 19/02/2026",
-      "ementa": "patrolamento e cascalhamento na estrada do Bairro Patrimônio do Café.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12248/indicacao-n-73-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 074 de 19/02/2026",
-      "ementa": "patrolamento e cascalhamento bairro santa helena",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12249/indicacao-de-n-074-de-19022026"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5088,162 +5104,42 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 110 de 19/02/2026",
-      "ementa": "patrolamento e cascalhamento das estradas rurais do Bairro Estela, no Município de Ibaiti.",
-      "status": "Indicação 110Retirado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12296/indicacao-n-110-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 095 de 19/02/2026",
-      "ementa": "pavimentação asfáltica do Bairro Patrimônio do Café até o Bairro Santa Helena, com ligação até a PR-531.",
+      "titulo": "INDICAÇÃO DE Nº 074 de 19/02/2026",
+      "ementa": "patrolamento e cascalhamento bairro santa helena",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12281/indicacao-de-n-095-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12249/indicacao-de-n-074-de-19022026"
     },
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 094 de 19/02/2026",
-      "ementa": "pavimentação asfáltica na Vila Rural Ananias Costa, no Bairro Patrimônio do Café.",
+      "titulo": "INDICAÇÃO Nº 73 de 19/02/2026",
+      "ementa": "patrolamento e cascalhamento na estrada do Bairro Patrimônio do Café.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12280/indicacao-de-n-094-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12248/indicacao-n-73-de-19022026"
     },
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 093 de 19/02/2026",
-      "ementa": "academia ao ar livre junto à UBS Suzimar Rodrigues de Melo, no Bairro Patrimônio do Café.",
+      "titulo": "INDICAÇÃO DE Nº 72 de 19/02/2026",
+      "ementa": "patrolamento e cascalhamento na Vila Rural Ananias Costa, no Bairro Patrimônio do Café.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12279/indicacao-de-n-093-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12247/indicacao-de-n-72-de-19022026"
     },
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 092 de 19/02/2026",
-      "ementa": "reforma e ampliação da UBS Suzimar Rodrigues de Melo, no Bairro Patrimônio do Café, com implantação de sala de atendimento odontológico equipada com todos os equipamentos necessários.",
+      "titulo": "INDICAÇÃO Nº 71 DE 19/02/2026",
+      "ementa": "roçada no campo, podas das árvores e retirada de galhos no Bairro Patrimônio do Café.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12278/indicacao-de-n-092-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12246/indicacao-n-71-de-19022026"
     },
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 091 de 19/02/2026",
-      "ementa": "manutenção na ponte próxima ao Ipirangão.",
+      "titulo": "INDICAÇÃO DE Nº 070 de 19/02/2026",
+      "ementa": "roçada da estrada que se inicia na BR-153 até a Vila Rural Ananias Costa, no Bairro Patrimônio do Café.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12277/indicacao-de-n-091-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 090 de 19/02/2026",
-      "ementa": "manutenção na ponte próxima à propriedade do Sr. Dacir.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12265/indicacao-de-n-090-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 089 de 19/02/2026",
-      "ementa": "manutenção na ponte próxima à propriedade do Sr. Hudson, considerando o risco às pessoas que transitam diariamente pelo local.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12264/indicacao-de-n-089-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 088 de 19/02/2026",
-      "ementa": "estudo técnico visando a implantação de lixeiras estratégicas no Município de Ibaiti.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12263/indicacao-de-n-088-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 087 de 19/02/2026",
-      "ementa": "manutenção no poço artesiano do Bairro São Roque do Bugio, tendo em vista que a falta de manutenção vem ocasionando frequentes interrupções no abastecimento de água.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12262/indicacao-de-n-087-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 086 de 19/02/2026",
-      "ementa": "melhorias na entrada do Bairro Patrimônio do Café, com implantação de redutor de velocidade e iluminação adequada, considerando o intenso fluxo de veículos, inclusive com saída de ônibus escolar várias vezes ao dia.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12261/indicacao-de-n-086-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 085 de 19/02/2026",
-      "ementa": "melhorias no trevo do Alto da Cidade, com instalação de redutor de velocidade (lombada) e iluminação adequada, tendo em vista que no local vêm ocorrendo vários acidentes, inclusive com vítimas fatais.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12260/indicacao-de-n-085-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 084 de 19/02/2026",
-      "ementa": "conserto de um buraco na Rua Hermelindo Marodin, nº 1063, no Alto da Cidade.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12259/indicacao-de-n-084-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 083 de 19/02/2026",
-      "ementa": "caçamba de lixo na Feira da Lua e Sol, considerando que não há local adequado para descarte dos resíduos.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12258/indicacao-de-n-083-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 082 de 19/02/2026",
-      "ementa": "construída área de lazer com instalação de parquinho infantil para as crianças no Bairro Mãe Rainha, ao lado do projeto do antigo Ginásio de Esportes.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12257/indicacao-de-n-082-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 81 DE 19/02/2026",
-      "ementa": "patrolamento e cascalhamento na estrada do Lambari – P.A. Vale Verde.",
-      "status": "Indicação 81Retirado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12256/indicacao-n-81-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 080/2026 de 19/02/2026",
-      "ementa": "patrolamento e cascalhamento no sentido da Pedreira do Sr. Paulo, no Bairro Fazendinha.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12255/indicacao-de-n-0802026-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 079 de 19/02/2026",
-      "ementa": "o patrolamento e cascalhamento do Bairro Estela",
-      "status": "Indicação 79Retirado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12254/indicacao-de-n-079-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 078 de 19/02/2026",
-      "ementa": "patrolamento e cascalhamento na estrada dos Bairros Carneiro e Figueira Branca.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12253/indicacao-de-n-078-de-19022026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 077 de 19/02/2026",
-      "ementa": "cascalhamento e patrolamento bairro britador",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12252/indicacao-de-n-077-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12245/indicacao-de-n-070-de-19022026"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5256,10 +5152,170 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 070 de 19/02/2026",
-      "ementa": "roçada da estrada que se inicia na BR-153 até a Vila Rural Ananias Costa, no Bairro Patrimônio do Café.",
+      "titulo": "INDICAÇÃO DE Nº 077 de 19/02/2026",
+      "ementa": "cascalhamento e patrolamento bairro britador",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12245/indicacao-de-n-070-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12252/indicacao-de-n-077-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 078 de 19/02/2026",
+      "ementa": "patrolamento e cascalhamento na estrada dos Bairros Carneiro e Figueira Branca.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12253/indicacao-de-n-078-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 079 de 19/02/2026",
+      "ementa": "o patrolamento e cascalhamento do Bairro Estela",
+      "status": "Indicação 79Retirado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12254/indicacao-de-n-079-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 080/2026 de 19/02/2026",
+      "ementa": "patrolamento e cascalhamento no sentido da Pedreira do Sr. Paulo, no Bairro Fazendinha.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12255/indicacao-de-n-0802026-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 81 DE 19/02/2026",
+      "ementa": "patrolamento e cascalhamento na estrada do Lambari – P.A. Vale Verde.",
+      "status": "Indicação 81Retirado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12256/indicacao-n-81-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 082 de 19/02/2026",
+      "ementa": "construída área de lazer com instalação de parquinho infantil para as crianças no Bairro Mãe Rainha, ao lado do projeto do antigo Ginásio de Esportes.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12257/indicacao-de-n-082-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 083 de 19/02/2026",
+      "ementa": "caçamba de lixo na Feira da Lua e Sol, considerando que não há local adequado para descarte dos resíduos.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12258/indicacao-de-n-083-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 084 de 19/02/2026",
+      "ementa": "conserto de um buraco na Rua Hermelindo Marodin, nº 1063, no Alto da Cidade.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12259/indicacao-de-n-084-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 085 de 19/02/2026",
+      "ementa": "melhorias no trevo do Alto da Cidade, com instalação de redutor de velocidade (lombada) e iluminação adequada, tendo em vista que no local vêm ocorrendo vários acidentes, inclusive com vítimas fatais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12260/indicacao-de-n-085-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 086 de 19/02/2026",
+      "ementa": "melhorias na entrada do Bairro Patrimônio do Café, com implantação de redutor de velocidade e iluminação adequada, considerando o intenso fluxo de veículos, inclusive com saída de ônibus escolar várias vezes ao dia.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12261/indicacao-de-n-086-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 087 de 19/02/2026",
+      "ementa": "manutenção no poço artesiano do Bairro São Roque do Bugio, tendo em vista que a falta de manutenção vem ocasionando frequentes interrupções no abastecimento de água.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12262/indicacao-de-n-087-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 088 de 19/02/2026",
+      "ementa": "estudo técnico visando a implantação de lixeiras estratégicas no Município de Ibaiti.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12263/indicacao-de-n-088-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 089 de 19/02/2026",
+      "ementa": "manutenção na ponte próxima à propriedade do Sr. Hudson, considerando o risco às pessoas que transitam diariamente pelo local.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12264/indicacao-de-n-089-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 090 de 19/02/2026",
+      "ementa": "manutenção na ponte próxima à propriedade do Sr. Dacir.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12265/indicacao-de-n-090-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 091 de 19/02/2026",
+      "ementa": "manutenção na ponte próxima ao Ipirangão.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12277/indicacao-de-n-091-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 092 de 19/02/2026",
+      "ementa": "reforma e ampliação da UBS Suzimar Rodrigues de Melo, no Bairro Patrimônio do Café, com implantação de sala de atendimento odontológico equipada com todos os equipamentos necessários.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12278/indicacao-de-n-092-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 093 de 19/02/2026",
+      "ementa": "academia ao ar livre junto à UBS Suzimar Rodrigues de Melo, no Bairro Patrimônio do Café.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12279/indicacao-de-n-093-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 094 de 19/02/2026",
+      "ementa": "pavimentação asfáltica na Vila Rural Ananias Costa, no Bairro Patrimônio do Café.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12280/indicacao-de-n-094-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 095 de 19/02/2026",
+      "ementa": "pavimentação asfáltica do Bairro Patrimônio do Café até o Bairro Santa Helena, com ligação até a PR-531.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12281/indicacao-de-n-095-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 110 de 19/02/2026",
+      "ementa": "patrolamento e cascalhamento das estradas rurais do Bairro Estela, no Município de Ibaiti.",
+      "status": "Indicação 110Retirado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12296/indicacao-n-110-de-19022026"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 45 DE 29/01/2026",
+      "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5284,14 +5340,6 @@ window.RX = {
       "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 45 DE 29/01/2026",
-      "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5360,10 +5408,10 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 276-2025",
-      "ementa": "roçada do Campo do Patrimônio do Café.",
+      "titulo": "INDICAÇÃO Nº 278-2025",
+      "ementa": "patrolamento e cascalhamento da estrada abaixo do Asilo.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10916/indicacao-n-276-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10919/indicacao-n-278-2025"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5376,10 +5424,18 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 278-2025",
-      "ementa": "patrolamento e cascalhamento da estrada abaixo do Asilo.",
+      "titulo": "INDICAÇÃO Nº 275-2025",
+      "ementa": "roçada na beirada da estrada BR 153 até a Vila Rural do Patrimônio de Café",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10919/indicacao-n-278-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10915/indicacao-n-275-2025"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 276-2025",
+      "ementa": "roçada do Campo do Patrimônio do Café.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10916/indicacao-n-276-2025"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5388,14 +5444,6 @@ window.RX = {
       "ementa": "compra de uma máquina de lavar com calandra para o Hospital Municipal",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10918/indicacao-n-277-2025"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 275-2025",
-      "ementa": "roçada na beirada da estrada BR 153 até a Vila Rural do Patrimônio de Café",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10915/indicacao-n-275-2025"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5424,18 +5472,18 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 238-2025",
-      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que se feita cascalhamento e limpeza do estacionamento da UBS Airton Ferreira de Mello no Bairro Cohapar",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10604/indicacao-n-238-2025"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 237-2025",
       "ementa": "Os Vereadores que esta subscrevem, requerem que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que seja feito um centro recreativo e esportivo na praça Júlio Faráh.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10603/indicacao-n-237-2025"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 238-2025",
+      "ementa": "O Vereador que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências junto ao Departamento competente para que se feita cascalhamento e limpeza do estacionamento da UBS Airton Ferreira de Mello no Bairro Cohapar",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10604/indicacao-n-238-2025"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5448,14 +5496,6 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 222-2025",
-      "ementa": "tomada de providências junto ao Departamento competente para que seja feito estudo técnico para que seja feito estacionamento em ambos os lados da Rua Rui Barbosa desde a Rodoviária até o cruzamento com Av. Gov. Paulo Crus Pimentel.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10507/indicacao-n-222-2025"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 221-2025",
       "ementa": "tomada de providências junto ao Departamento competente para que seja feito estudo para a adequação de todos as lombadas do município de acordo com o Código de Trânsito Brasileiro e Resolução CONTRAN nº 600/2016.",
       "status": "Aprovado",
@@ -5464,10 +5504,26 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 222-2025",
+      "ementa": "tomada de providências junto ao Departamento competente para que seja feito estudo técnico para que seja feito estacionamento em ambos os lados da Rua Rui Barbosa desde a Rodoviária até o cruzamento com Av. Gov. Paulo Crus Pimentel.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10507/indicacao-n-222-2025"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 214-2025",
       "ementa": "Os Vereadores que esta subscrevem, requerem que após a tramitação regimental, seja encaminhada ao Prefeito Municipal, a fim de que sejam tomadas as providências para a reforma e regularização da documentação do Aeroporto Moisés Lupion, localizado no Distrito do Campinhos, neste Município.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10382/indicacao-n-214-2025"
+    },
+    {
+      "autor": "Tadeu Melancia",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 158-2025",
+      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o recapeamento asfáltico da Rua Tertuliano de Moura Bueno, iniciando no atacadão Subtil até a faculdade",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10223/indicacao-n-158-2025"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5488,10 +5544,10 @@ window.RX = {
     {
       "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 158-2025",
-      "ementa": "O Vereador subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que se faça o recapeamento asfáltico da Rua Tertuliano de Moura Bueno, iniciando no atacadão Subtil até a faculdade",
+      "titulo": "Indicação nº 112/2025",
+      "ementa": "MANUTENÇÃO DA LOMBADA DA RUA ANTÔNIO GUILHERME SCHUENCK Nº 151",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10223/indicacao-n-158-2025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10110/indicacao-n-1122025-2"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5500,14 +5556,6 @@ window.RX = {
       "ementa": "SINALIZAÇÃO NA CAIXA DE CONTENÇÃO DE ÁGUA PROXIMO A PROPRIEDADE DO ROGÉRIO PEREZ PRÓXIMO AO BAIRRO IPIRANGUINHA",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10111/indicacao-n-1132025-2"
-    },
-    {
-      "autor": "Tadeu Melancia",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 112/2025",
-      "ementa": "MANUTENÇÃO DA LOMBADA DA RUA ANTÔNIO GUILHERME SCHUENCK Nº 151",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10110/indicacao-n-1122025-2"
     },
     {
       "autor": "Tadeu Melancia",
@@ -5583,6 +5631,14 @@ window.RX = {
     },
     {
       "autor": "Tadeu Melancia",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
+    },
+    {
+      "autor": "Tadeu Melancia",
       "tipo": "Indicação / Proposição",
       "titulo": "PROJETO DE RESOLUÇÃO Nº 010 DE 2026",
       "ementa": "Dispõe sobre a abertura de Crédito Adicional Suplementar por Anulação Parcial de Dotação no Orçamento da Câmara Municipal de Ibaiti para o exercício de 2026",
@@ -5610,7 +5666,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -5752,18 +5808,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
-      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 200 de 25 de maio de 2026 de autoria da 19ª legislatura",
       "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
+      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Tania Constantino",
@@ -5776,14 +5832,6 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 170, de 21/04/2026",
-      "ementa": "revitalização da Unidade Básica de Saúde da Mulher, com melhorias estruturais, manutenção predial e adequações necessárias, visando melhores condições de atendimento à população e de trabalho aos profissionais da saúde.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12788/indicacao-n-170-de-21042026"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 171, de 21/04/2026",
       "ementa": "realizado pedido junto ao Departamento Nacional de Infraestrutura de Transportes – DNIT, objetivando melhorias no acesso ao Bairro Turma 30, contemplando ambos os lados da estrada, garantindo melhores condições de trafegabilidade e segurança aos moradores e usuários da via.",
       "status": "Aprovado",
@@ -5792,10 +5840,10 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 160, de 26 de março de 2026",
-      "ementa": "realizada atividade itinerante do CRAS, com atendimento periódico nos distritos do município, visando ampliar o acesso da população aos serviços socioassistenciais.",
+      "titulo": "INDICAÇÃO Nº 170, de 21/04/2026",
+      "ementa": "revitalização da Unidade Básica de Saúde da Mulher, com melhorias estruturais, manutenção predial e adequações necessárias, visando melhores condições de atendimento à população e de trabalho aos profissionais da saúde.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12675/indicacao-n-160-de-26-de-marco-de-2026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12788/indicacao-n-170-de-21042026"
     },
     {
       "autor": "Tania Constantino",
@@ -5808,10 +5856,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 151, de 23/03/2026",
-      "ementa": "implantação de faixa de pedestres nas proximidades do Mercado Machado, Sanepar e do Posto do Padre, visando maior segurança aos pedestres.",
-      "status": "INDICAÇÃO Nº 151Retirado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12622/indicacao-n-151-de-23032026"
+      "titulo": "INDICAÇÃO Nº 160, de 26 de março de 2026",
+      "ementa": "realizada atividade itinerante do CRAS, com atendimento periódico nos distritos do município, visando ampliar o acesso da população aos serviços socioassistenciais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12675/indicacao-n-160-de-26-de-marco-de-2026"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 149, de 23/03/2026",
+      "ementa": "lombada elevada próxima ao Mercado Pedro Machado, visando atender as crianças que saem da escola, especialmente os alunos da Escola Municipal Clovete.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12620/indicacao-n-149-de-23032026"
     },
     {
       "autor": "Tania Constantino",
@@ -5832,26 +5888,10 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 149, de 23/03/2026",
-      "ementa": "lombada elevada próxima ao Mercado Pedro Machado, visando atender as crianças que saem da escola, especialmente os alunos da Escola Municipal Clovete.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12620/indicacao-n-149-de-23032026"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 124 de 25/02/2026",
-      "ementa": "implantação  de  cronograma de limpeza pública e recolhimento de entulhos no município de Ibaiti.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12399/indicacao-de-n-124-de-25022026"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 123 de 25/02/2026",
-      "ementa": "colocação de bancos nas pistas de saúde do Município.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12398/indicacao-de-n-123-de-25022026"
+      "titulo": "INDICAÇÃO Nº 151, de 23/03/2026",
+      "ementa": "implantação de faixa de pedestres nas proximidades do Mercado Machado, Sanepar e do Posto do Padre, visando maior segurança aos pedestres.",
+      "status": "INDICAÇÃO Nº 151Retirado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12622/indicacao-n-151-de-23032026"
     },
     {
       "autor": "Tania Constantino",
@@ -5864,18 +5904,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 106 de 19/12/2026",
-      "ementa": "realização de roçagem e limpeza na Rua Arthur Santos, a partir da esquina do Centro Recreativo Fabrício Leal, seguindo no sentido do Posto Transbrasiliana.",
+      "titulo": "INDICAÇÃO DE Nº 123 de 25/02/2026",
+      "ementa": "colocação de bancos nas pistas de saúde do Município.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12292/indicacao-n-106-de-19122026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12398/indicacao-de-n-123-de-25022026"
     },
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 108 de 19/02/2026",
-      "ementa": "operação tapa-buracos no cruzamento da Rua João Leandro com a Rua José Claudomiro Gonçalves.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12294/indicacao-n-108-de-19022026"
+      "titulo": "INDICAÇÃO DE Nº 124 de 25/02/2026",
+      "ementa": "implantação  de  cronograma de limpeza pública e recolhimento de entulhos no município de Ibaiti.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12399/indicacao-de-n-124-de-25022026"
     },
     {
       "autor": "Tania Constantino",
@@ -5888,10 +5928,26 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 108 de 19/02/2026",
+      "ementa": "operação tapa-buracos no cruzamento da Rua João Leandro com a Rua José Claudomiro Gonçalves.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12294/indicacao-n-108-de-19022026"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 107 de 19/02/2026",
       "ementa": "realização de roçagem e limpeza na Rua Alcebides Rodrigues de Mello e na Rua Amado Fortunato Heidgger, no Bairro João Edmundo de Carvalho.",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12293/indicacao-n-107-de-19022026"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 106 de 19/12/2026",
+      "ementa": "realização de roçagem e limpeza na Rua Arthur Santos, a partir da esquina do Centro Recreativo Fabrício Leal, seguindo no sentido do Posto Transbrasiliana.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12292/indicacao-n-106-de-19122026"
     },
     {
       "autor": "Tania Constantino",
@@ -5920,10 +5976,10 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 45 DE 29/01/2026",
-      "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
+      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
+      "ementa": "revitalização da Rua Tertuliano Moura.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
     },
     {
       "autor": "Tania Constantino",
@@ -5936,26 +5992,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 22 DE 29/01/2026",
+      "ementa": "faça reparos na UBS Prefeito Dirceu Silveira Bueno – Gralha Azul, com instalação de grades nas portas e janelas e reposição das calhas furtadas.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12177/indicacao-22-de-29012026"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 25 DE 29/01/2026",
       "ementa": "disponibilização de veículo às equipes de Saúde da Família, em sistema de rodízio entre as UBS por proximidade urbana, visando maior efetividade nas atividades dos profissionais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12180/indicacao-25-de-29012026"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 38 DE 29/01/2026",
-      "ementa": "revitalização da Rua Tertuliano Moura.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12193/indicacao-38-de-29012026"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 21 de 29/01/2026",
-      "ementa": "reparos na UBS Prefeito Dirceu Silveira Bueno – Gralha Azul, com instalação de grades nas portas e janelas e reposição das calhas furtadas.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12176/indicacao-21-de-29012026"
     },
     {
       "autor": "Tania Constantino",
@@ -5968,6 +6016,14 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 27 de 29/01/2026",
+      "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 20 DE 29/01/2026",
       "ementa": "implantação de agenda do carro da saúde, deixando-o disponível ao agente comunitário para visitas em loco aos pacientes do Patrimônio do Café e região de cobertura.",
       "status": "Aprovado",
@@ -5976,10 +6032,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 22 DE 29/01/2026",
-      "ementa": "faça reparos na UBS Prefeito Dirceu Silveira Bueno – Gralha Azul, com instalação de grades nas portas e janelas e reposição das calhas furtadas.",
+      "titulo": "INDICAÇÃO 21 de 29/01/2026",
+      "ementa": "reparos na UBS Prefeito Dirceu Silveira Bueno – Gralha Azul, com instalação de grades nas portas e janelas e reposição das calhas furtadas.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12177/indicacao-22-de-29012026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12176/indicacao-21-de-29012026"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 45 DE 29/01/2026",
+      "ementa": "pagamento de Vale Refeição a todos os servidores municipais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12200/indicacao-45-de-29012026"
     },
     {
       "autor": "Tania Constantino",
@@ -5992,14 +6056,6 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 27 de 29/01/2026",
-      "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "Emenda Impositiva de Bancada para 2026",
       "ementa": "Emenda Impositiva de Bancada para o exercício de 2026",
       "status": "Aprovado",
@@ -6008,18 +6064,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 343, de 11/12/2025",
-      "ementa": "Lombada José G. Dias",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11411/indicacao-de-n-343-de-11122025"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO DE Nº. 342 DE 11/12/2025",
       "ementa": "Lombada Teófilo C. Dib",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11421/indicacao-de-n-342-de-11122025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 343, de 11/12/2025",
+      "ementa": "Lombada José G. Dias",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11411/indicacao-de-n-343-de-11122025"
     },
     {
       "autor": "Tania Constantino",
@@ -6056,18 +6112,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 261-2025",
-      "ementa": "contratação de mais um fisioterapeuta para atendimento na UBS da Vila Guay.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10817/indicacao-n-261-2025"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 262-2025",
       "ementa": "contratação de mais um fisioterapeuta para atendimento no UBS Central",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10818/indicacao-n-262-2025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 261-2025",
+      "ementa": "contratação de mais um fisioterapeuta para atendimento na UBS da Vila Guay.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10817/indicacao-n-261-2025"
     },
     {
       "autor": "Tania Constantino",
@@ -6128,18 +6184,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 203-2025",
-      "ementa": "A Vereadora que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências legais junto ao departamento competente para que sejam realizadas melhorias no ponto de ônibus existente na Praça Júlio Farah.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10305/indicacao-n-203-2025"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 205-2025",
       "ementa": "A Vereadora que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências legais junto ao departamento competente para que seja concedido adicional de insalubridade às serventes escolares.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10307/indicacao-n-205-2025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 203-2025",
+      "ementa": "A Vereadora que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências legais junto ao departamento competente para que sejam realizadas melhorias no ponto de ônibus existente na Praça Júlio Farah.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10305/indicacao-n-203-2025"
     },
     {
       "autor": "Tania Constantino",
@@ -6168,18 +6224,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 137/2025",
-      "ementa": "REPARO DE CALÇADA DA RUA JOAQUIM DA SILVA RÉIS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10134/indicacao-n-1372025"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 136/2025",
       "ementa": "IMPLANTAÇÃO DE CAPS",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10135/indicacao-n-1362025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 137/2025",
+      "ementa": "REPARO DE CALÇADA DA RUA JOAQUIM DA SILVA RÉIS",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10134/indicacao-n-1372025"
     },
     {
       "autor": "Tania Constantino",
@@ -6200,26 +6256,10 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 130/2025",
-      "ementa": "DISPONIBILIZAÇÃO DE 1 PROFISSIONAL MÉDICO OBSTETRÍCIA PARA ATENDIMENTO NO HOSPITAL",
+      "titulo": "Indicação nº 125/2025",
+      "ementa": "VIABILIDADE DE INSTALAÇÃO DE UMA LOMBADA OU UMA ROTATÓRIA NO VIADUTO QUE DÁ ACESSO A VILA SANTO ANTÔNIO",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10127/indicacao-n-1302025"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 129/2025",
-      "ementa": "DISPONIBILIZAÇÃO DE 2 PROFISSIONAIS MÉDICOS PARA ATENDIMENTO NO HOSPITAL 24  HRS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10126/indicacao-n-1292025"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 127/2025",
-      "ementa": "CRIAÇÃO DE GUARDA MUNICIPAL",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10124/indicacao-n-1272025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10122/indicacao-n-1252025-2"
     },
     {
       "autor": "Tania Constantino",
@@ -6232,18 +6272,26 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 125/2025",
-      "ementa": "VIABILIDADE DE INSTALAÇÃO DE UMA LOMBADA OU UMA ROTATÓRIA NO VIADUTO QUE DÁ ACESSO A VILA SANTO ANTÔNIO",
+      "titulo": "Indicação nº 127/2025",
+      "ementa": "CRIAÇÃO DE GUARDA MUNICIPAL",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10122/indicacao-n-1252025-2"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10124/indicacao-n-1272025"
     },
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 118/2025",
-      "ementa": "MELHORIA NA SINALIZAÇÃO DA RUA JOÃO ALFREDO COSTA E NA RUA ALCEBIÁDES RODRIGUES DE MELO",
+      "titulo": "Indicação nº 129/2025",
+      "ementa": "DISPONIBILIZAÇÃO DE 2 PROFISSIONAIS MÉDICOS PARA ATENDIMENTO NO HOSPITAL 24  HRS",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10115/indicacao-n-1182025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10126/indicacao-n-1292025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 130/2025",
+      "ementa": "DISPONIBILIZAÇÃO DE 1 PROFISSIONAL MÉDICO OBSTETRÍCIA PARA ATENDIMENTO NO HOSPITAL",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10127/indicacao-n-1302025"
     },
     {
       "autor": "Tania Constantino",
@@ -6264,10 +6312,26 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 118/2025",
+      "ementa": "MELHORIA NA SINALIZAÇÃO DA RUA JOÃO ALFREDO COSTA E NA RUA ALCEBIÁDES RODRIGUES DE MELO",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10115/indicacao-n-1182025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 92/2025",
       "ementa": "PROGRAMA DE CONTROLE DE NATALIDADE DE CÃES",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10093/indicacao-n-922025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 95/2025",
+      "ementa": "COBERTURA PARA FROTA DE ÔNIBUS ESCOLAR",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10096/indicacao-n-952025"
     },
     {
       "autor": "Tania Constantino",
@@ -6288,14 +6352,6 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 73/2025",
-      "ementa": "ÔNIBUS DE SAÚDE PARA TRANSPORTE DE PACIENTES PARA JACAREZINHO, COM SAÍDA APÓS DO MEIO DIA",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10073/indicacao-n-732025"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 93/2025",
       "ementa": "LIMPEZA DE TERRENO DESTINADO PARA ESPAÇO DE LAZER NA RUA DOMINGOS JOSÉ DE ABREU NO BAIRRO MÃE RAINHA",
       "status": "Aprovado",
@@ -6304,10 +6360,10 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 95/2025",
-      "ementa": "COBERTURA PARA FROTA DE ÔNIBUS ESCOLAR",
+      "titulo": "Indicação nº 73/2025",
+      "ementa": "ÔNIBUS DE SAÚDE PARA TRANSPORTE DE PACIENTES PARA JACAREZINHO, COM SAÍDA APÓS DO MEIO DIA",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10096/indicacao-n-952025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10073/indicacao-n-732025"
     },
     {
       "autor": "Tania Constantino",
@@ -6324,6 +6380,14 @@ window.RX = {
       "ementa": "VALE ALIMENTAÇÃO",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9967/indicacao-n-182025"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
     },
     {
       "autor": "Tania Constantino",
@@ -6354,7 +6418,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -6408,18 +6472,18 @@ window.RX = {
     {
       "autor": "Tania Constantino",
       "tipo": "Projeto de Lei",
-      "titulo": "PROJETO DE LEI Nº 002, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo.",
-      "ementa": "RESPOSIÇÃO VEREADORES",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4830/projeto-de-lei-n-002-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo"
-    },
-    {
-      "autor": "Tania Constantino",
-      "tipo": "Projeto de Lei",
       "titulo": "PROJETO DE LEI Nº 001, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo Vereadores da 19ª Legislatura.",
       "ementa": "REPOSIÇÃO SERVIDORES CÂMARA",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/4829/projeto-de-lei-n-001-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo-vereadores-da-19-legislatura"
+    },
+    {
+      "autor": "Tania Constantino",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 002, DE 20 DE JANEIRO DE 2026. Oriundo do Poder Legislativo.",
+      "ementa": "RESPOSIÇÃO VEREADORES",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/4830/projeto-de-lei-n-002-de-20-de-janeiro-de-2026-oriundo-do-poder-legislativo"
     },
     {
       "autor": "Tania Constantino",
@@ -6512,14 +6576,6 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
-      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
-      "status": "Em tramitação",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 207 de 25 de maio de 2026",
       "ementa": "patrolamento e cascalhamento na estrada de acesso ao Sítio Recanto Feliz, localizado na região do Banco da Terra, bairro Vassoural, neste município, visando garantir melhores condições de tráfego e segurança aos moradores e produtores rurais da localidade.",
       "status": "Aprovado",
@@ -6532,6 +6588,14 @@ window.RX = {
       "ementa": "ampliação e adequação da estrutura do atual Terminal Rodoviário Municipal, visando possibilitar a instalação da UBS Central no local, garantindo melhores condições de atendimento à população, acessibilidade e espaço físico adequado aos usuários do sistema público de saúde.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12953/indicacao-n-200-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 199 de 25 de maio de 2026 de autoria da 19ª legislatura:",
+      "ementa": "transferência do Terminal Rodoviário Municipal para área localizada às margens da BR-153, objetivando melhorar o fluxo de veículos, facilitar o acesso de ônibus intermunicipais e interestaduais, proporcionar maior segurança aos usuários e contribuir para a mobilidade urbana do município.",
+      "status": "Em tramitação",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12952/indicacao-n-199-de-25-de-maio-de-2026-de-autoria-da-19-legislatura"
     },
     {
       "autor": "Vera do Julinho",
@@ -6568,22 +6632,6 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 155, de 23/03/2026",
-      "ementa": "reforma do parque infantil e da academia ao ar livre localizados no D.E.R.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12626/indicacao-n-155-de-23032026"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 154, de 23/03/2026",
-      "ementa": "patrolamento e cascalhamento da estrada que desce da residência do Senhor João Batista em direção a São João do Paraíso, passando pela entrada da Fazenda 70 Alqueires.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12625/indicacao-n-154-de-23032026"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 153, de 23/03/2026",
       "ementa": "patrolamento das ruas do Patrimônio São João do Paraíso.",
       "status": "Aprovado",
@@ -6600,6 +6648,22 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 154, de 23/03/2026",
+      "ementa": "patrolamento e cascalhamento da estrada que desce da residência do Senhor João Batista em direção a São João do Paraíso, passando pela entrada da Fazenda 70 Alqueires.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12625/indicacao-n-154-de-23032026"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 155, de 23/03/2026",
+      "ementa": "reforma do parque infantil e da academia ao ar livre localizados no D.E.R.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12626/indicacao-n-155-de-23032026"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 156, de 23/03/2026",
       "ementa": "realização de operação tapa-buracos na Rua Marcelino Cipriano da Silva.",
       "status": "Aprovado",
@@ -6612,6 +6676,14 @@ window.RX = {
       "ementa": "implantação  de  cronograma de limpeza pública e recolhimento de entulhos no município de Ibaiti.",
       "status": "Em tramitação",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12399/indicacao-de-n-124-de-25022026"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 100 de 19/02/2026",
+      "ementa": "estudo técnico e providências necessárias para a implantação de um CAPS – Centro de Atenção Psicossocial – no Município.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12286/indicacao-de-n-100-de-19022026"
     },
     {
       "autor": "Vera do Julinho",
@@ -6640,10 +6712,10 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 097 de 19/02/2026",
-      "ementa": "disponibilizado veículo para transporte de pacientes que necessitam realizar consultas médicas no Município de Cornélio Procópio.",
+      "titulo": "INDICAÇÃO DE Nº 099 de 19/02/2026",
+      "ementa": "operação tapa-buracos e revitalização das ruas do Bairro Gralha Azul.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12283/indicacao-de-n-097-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12285/indicacao-de-n-099-de-19022026"
     },
     {
       "autor": "Vera do Julinho",
@@ -6656,26 +6728,18 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 100 de 19/02/2026",
-      "ementa": "estudo técnico e providências necessárias para a implantação de um CAPS – Centro de Atenção Psicossocial – no Município.",
+      "titulo": "INDICAÇÃO DE Nº 097 de 19/02/2026",
+      "ementa": "disponibilizado veículo para transporte de pacientes que necessitam realizar consultas médicas no Município de Cornélio Procópio.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12286/indicacao-de-n-100-de-19022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12283/indicacao-de-n-097-de-19022026"
     },
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 099 de 19/02/2026",
-      "ementa": "operação tapa-buracos e revitalização das ruas do Bairro Gralha Azul.",
+      "titulo": "INDICAÇÃO 55 DE 05/02/2026",
+      "ementa": "instalação de uma academia ao ar livre no Bairro Paulistinha.",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12285/indicacao-de-n-099-de-19022026"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 60 DE 05/02/2026",
-      "ementa": "calçamento com pavimentação da Rua Antônio Cenra, no Bairro Vassoural.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12216/indicacao-60-de-05022026"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12211/indicacao-55-de-05022026"
     },
     {
       "autor": "Vera do Julinho",
@@ -6692,6 +6756,14 @@ window.RX = {
       "ementa": "calçamento com pavimentação da Rua Pedro Leonardo dos Santos.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12217/indicacao-61-de-05022026"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 60 DE 05/02/2026",
+      "ementa": "calçamento com pavimentação da Rua Antônio Cenra, no Bairro Vassoural.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12216/indicacao-60-de-05022026"
     },
     {
       "autor": "Vera do Julinho",
@@ -6736,14 +6808,6 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 55 DE 05/02/2026",
-      "ementa": "instalação de uma academia ao ar livre no Bairro Paulistinha.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12211/indicacao-55-de-05022026"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 53 DE 05/02/2026",
       "ementa": "instalação de um parque infantil na Praça do Bairro Vassoural.",
       "status": "Aprovado",
@@ -6752,26 +6816,10 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 28 DE 29/01/2026",
-      "ementa": "patrolamento e cascalhamento das estradas da Vila Rural, Banco da Terra, Santos Reis, Banco da Terra José Geraldo, estrada do bairro dos Leonardos saindo no Mercado Estrela do Norte, Fazenda Velha, estrada do bairro Choquinho e estrada da Santa Maria, no Distrito do Vassoural.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12183/indicacao-28-de-29012026"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO 27 de 29/01/2026",
       "ementa": "aplicação da Lei Complementar nº 226/2026 neste Município, assegurando os direitos de todos os servidores públicos municipais.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12182/indicacao-27-de-29012026"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO 26 DE 29/01/2026",
-      "ementa": "Projeto de Lei que torne ponto facultativo o dia do Aniversário de todos os Servidores Públicos Municipais.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12181/indicacao-26-de-29012026"
     },
     {
       "autor": "Vera do Julinho",
@@ -6788,6 +6836,22 @@ window.RX = {
       "ementa": "contratação de um(a) fisioterapeuta para atendimento no Posto de Saúde Central.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12184/indicacao-29-de-29012026"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 28 DE 29/01/2026",
+      "ementa": "patrolamento e cascalhamento das estradas da Vila Rural, Banco da Terra, Santos Reis, Banco da Terra José Geraldo, estrada do bairro dos Leonardos saindo no Mercado Estrela do Norte, Fazenda Velha, estrada do bairro Choquinho e estrada da Santa Maria, no Distrito do Vassoural.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12183/indicacao-28-de-29012026"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO 26 DE 29/01/2026",
+      "ementa": "Projeto de Lei que torne ponto facultativo o dia do Aniversário de todos os Servidores Públicos Municipais.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/12181/indicacao-26-de-29012026"
     },
     {
       "autor": "Vera do Julinho",
@@ -6816,22 +6880,6 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 350, de 11/12/2025",
-      "ementa": "patrolamento da estrada banco da terra indo ao José Geraldo.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11418/indicacao-de-n-350-de-11122025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO DE Nº 346, de 11/12/2025",
-      "ementa": "conserto de 2 pontes da estrada do choquinho",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11414/indicacao-de-n-346-de-11122025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO DE Nº 347, de 11/12/2025.",
       "ementa": "Conserto de 2 pontes da estrada da Santa Maria",
       "status": "Aprovado",
@@ -6844,6 +6892,22 @@ window.RX = {
       "ementa": "Conserto a ponte próximo à casa do seu Aristides no bairro santos Reis",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11416/indicacao-de-n-348-de-11122025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 350, de 11/12/2025",
+      "ementa": "patrolamento da estrada banco da terra indo ao José Geraldo.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11418/indicacao-de-n-350-de-11122025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO DE Nº 346, de 11/12/2025",
+      "ementa": "conserto de 2 pontes da estrada do choquinho",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11414/indicacao-de-n-346-de-11122025"
     },
     {
       "autor": "Vera do Julinho",
@@ -6880,18 +6944,18 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 302-2025",
-      "ementa": "reforma de uma ponte na Santa Maria no Distrito do Vassoural.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11114/indicacao-n-302-2025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 301-2025",
       "ementa": "reforma das mesas e colocação de bancos na pracinha do Distrito do Vassoural.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11113/indicacao-n-301-2025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 302-2025",
+      "ementa": "reforma de uma ponte na Santa Maria no Distrito do Vassoural.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/11114/indicacao-n-302-2025"
     },
     {
       "autor": "Vera do Julinho",
@@ -6904,18 +6968,18 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 274-2025",
-      "ementa": "para seja colocado uma lixeira e instalação de uma caixa d’água, como também a manutenção dos banheiros, da pia e do fogão no projeto Piá",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10887/indicacao-n-274-2025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 268-2025",
       "ementa": "operação tapa buraco na Rua Otarico Bueno e na Rua da UBS do Bairro Gralha Azul",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10882/indicacao-n-268-2025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 274-2025",
+      "ementa": "para seja colocado uma lixeira e instalação de uma caixa d’água, como também a manutenção dos banheiros, da pia e do fogão no projeto Piá",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10887/indicacao-n-274-2025"
     },
     {
       "autor": "Vera do Julinho",
@@ -6936,18 +7000,18 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 258-2025",
-      "ementa": "A Vereadora que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências legais junto ao departamento competente, para que seja arrumado o vazamento de água no encanamento da Capela Mortuária no Distrito do Vassoural.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10799/indicacao-n-258-2025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 257-2025",
       "ementa": "A Vereadora que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências legais junto ao departamento competente, para que seja arrumado o vazamento de água no encanamento do Posto odontológico no Distrito do Vassoural",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10798/indicacao-n-257-2025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 258-2025",
+      "ementa": "A Vereadora que esta subscreve, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, a tomada de providências legais junto ao departamento competente, para que seja arrumado o vazamento de água no encanamento da Capela Mortuária no Distrito do Vassoural.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10799/indicacao-n-258-2025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7048,18 +7112,18 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "INDICAÇÃO Nº 164-2025",
-      "ementa": "A Vereadora subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que disponibilize a distribuição de senhas eletrônicas na recepção do laboratório da Fundação Municipal de Saúde de Ibaiti.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10230/indicacao-n-164-2025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "INDICAÇÃO Nº 165-2025",
       "ementa": "A Vereadora subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que disponibilize um computador para a recepção do laboratório da Fundação Municipal de Saúde de Ibaiti.",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10231/indicacao-n-165-2025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "INDICAÇÃO Nº 164-2025",
+      "ementa": "A Vereadora subscrevente, requer que após a tramitação regimental, seja encaminhada ao Excelentíssimo Senhor Prefeito como indicação, para que sejam tomadas as providências administrativas junto ao Departamento competente para que disponibilize a distribuição de senhas eletrônicas na recepção do laboratório da Fundação Municipal de Saúde de Ibaiti.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10230/indicacao-n-164-2025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7088,14 +7152,6 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 136/2025",
-      "ementa": "IMPLANTAÇÃO DE CAPS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10135/indicacao-n-1362025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 137/2025",
       "ementa": "REPARO DE CALÇADA DA RUA JOAQUIM DA SILVA RÉIS",
       "status": "Aprovado",
@@ -7104,34 +7160,10 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 130/2025",
-      "ementa": "DISPONIBILIZAÇÃO DE 1 PROFISSIONAL MÉDICO OBSTETRÍCIA PARA ATENDIMENTO NO HOSPITAL",
+      "titulo": "Indicação nº 136/2025",
+      "ementa": "IMPLANTAÇÃO DE CAPS",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10127/indicacao-n-1302025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 127/2025",
-      "ementa": "CRIAÇÃO DE GUARDA MUNICIPAL",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10124/indicacao-n-1272025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 128/2025",
-      "ementa": "CALÇAMENTO DAS RUAS DOMINGOS FERREIRA DOS SANTOS, ARISTIDES DE LIMA, LEÔNIDAS PINTO, DESCENDO A RUA ANTÔNIO CENRA E PEDRO FERNANDO NO DISTRITO DO VASSOURAL.",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10125/indicacao-n-1282025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 129/2025",
-      "ementa": "DISPONIBILIZAÇÃO DE 2 PROFISSIONAIS MÉDICOS PARA ATENDIMENTO NO HOSPITAL 24  HRS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10126/indicacao-n-1292025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10135/indicacao-n-1362025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7160,10 +7192,34 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 118/2025",
-      "ementa": "MELHORIA NA SINALIZAÇÃO DA RUA JOÃO ALFREDO COSTA E NA RUA ALCEBIÁDES RODRIGUES DE MELO",
+      "titulo": "Indicação nº 127/2025",
+      "ementa": "CRIAÇÃO DE GUARDA MUNICIPAL",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10115/indicacao-n-1182025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10124/indicacao-n-1272025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 128/2025",
+      "ementa": "CALÇAMENTO DAS RUAS DOMINGOS FERREIRA DOS SANTOS, ARISTIDES DE LIMA, LEÔNIDAS PINTO, DESCENDO A RUA ANTÔNIO CENRA E PEDRO FERNANDO NO DISTRITO DO VASSOURAL.",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10125/indicacao-n-1282025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 129/2025",
+      "ementa": "DISPONIBILIZAÇÃO DE 2 PROFISSIONAIS MÉDICOS PARA ATENDIMENTO NO HOSPITAL 24  HRS",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10126/indicacao-n-1292025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 130/2025",
+      "ementa": "DISPONIBILIZAÇÃO DE 1 PROFISSIONAL MÉDICO OBSTETRÍCIA PARA ATENDIMENTO NO HOSPITAL",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10127/indicacao-n-1302025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7172,6 +7228,14 @@ window.RX = {
       "ementa": "ARRUME A LOMBADA PRÓXIMA AO POSTO DA COHAPAR, NA RUA JOÃO ALFREDO COSTA",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10116/indicacao-n-1192025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 118/2025",
+      "ementa": "MELHORIA NA SINALIZAÇÃO DA RUA JOÃO ALFREDO COSTA E NA RUA ALCEBIÁDES RODRIGUES DE MELO",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10115/indicacao-n-1182025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7216,18 +7280,18 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 73/2025",
-      "ementa": "ÔNIBUS DE SAÚDE PARA TRANSPORTE DE PACIENTES PARA JACAREZINHO, COM SAÍDA APÓS DO MEIO DIA",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10073/indicacao-n-732025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 77/2025",
       "ementa": "LOMBADA NA RUA ANTÔNIO CENRA",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10077/indicacao-n-772025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 80/2025",
+      "ementa": "ELETROCARDIOGRAMA PARA UBS DE VASSOURAL",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10080/indicacao-n-802025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7240,6 +7304,14 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 73/2025",
+      "ementa": "ÔNIBUS DE SAÚDE PARA TRANSPORTE DE PACIENTES PARA JACAREZINHO, COM SAÍDA APÓS DO MEIO DIA",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10073/indicacao-n-732025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 79/2025",
       "ementa": "ELETROCARDIOGRAMA PARA UBS DA VILA GUAY",
       "status": "Aprovado",
@@ -7248,10 +7320,18 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 80/2025",
-      "ementa": "ELETROCARDIOGRAMA PARA UBS DE VASSOURAL",
+      "titulo": "Indicação nº 69/2025",
+      "ementa": "PATROLAMENTO DAS RUAS DO SÃO JOÃO DO PARAÍSO",
       "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10080/indicacao-n-802025"
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10069/indicacao-n-692025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 72/2025",
+      "ementa": "ATENDIMENTO ODONTÓLOGICO NA UBS DO POSTO DA MULHER DO JARDIM SÃO RAFAEL",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10072/indicacao-n-722025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7280,14 +7360,6 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 72/2025",
-      "ementa": "ATENDIMENTO ODONTÓLOGICO NA UBS DO POSTO DA MULHER DO JARDIM SÃO RAFAEL",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10072/indicacao-n-722025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 67/2025",
       "ementa": "FARMÁCIA ITINERANTE PARA COMPANHAR NO ATENDIMENTO MÉDICAS PARA AS UNIDADES DE SAÚDE DO VASSOURAL, PAULISTINHA, FAZENDA PLANALTO, VILA GUAY, EUSÉBIO DE OLIVEIRA, AMORINHA E PATRIMÔNIO DO CAFÉ",
       "status": "Aprovado",
@@ -7312,26 +7384,10 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 69/2025",
-      "ementa": "PATROLAMENTO DAS RUAS DO SÃO JOÃO DO PARAÍSO",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10069/indicacao-n-692025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 87/2025",
       "ementa": "PROJETO DE LEI QUE ALTERE A NOMENCLATURA E ATRIBUIÇÕES DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, PARA INCLUIR PARTICIPAÇÃO DOS DIREITOS DAS MULHERES",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10088/indicacao-n-872025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 36/2025",
-      "ementa": "CONSERTO E MANUTENÇÃO DO APARELHO DE RAIO X DO POSTO CENTRAL",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10035/indicacao-n-362025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7352,10 +7408,26 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 36/2025",
+      "ementa": "CONSERTO E MANUTENÇÃO DO APARELHO DE RAIO X DO POSTO CENTRAL",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10035/indicacao-n-362025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 35/2025",
       "ementa": "CONSERTO DE PONTE DA ESTRADA DO CHOQUINHO",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/10034/indicacao-n-352025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Indicação / Proposição",
+      "titulo": "Indicação nº 19/2025",
+      "ementa": "CONTRATAÇÃO MEDICOS",
+      "status": "Aprovado",
+      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9966/indicacao-n-192025"
     },
     {
       "autor": "Vera do Julinho",
@@ -7376,14 +7448,6 @@ window.RX = {
     {
       "autor": "Vera do Julinho",
       "tipo": "Indicação / Proposição",
-      "titulo": "Indicação nº 19/2025",
-      "ementa": "CONTRATAÇÃO MEDICOS",
-      "status": "Aprovado",
-      "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9966/indicacao-n-192025"
-    },
-    {
-      "autor": "Vera do Julinho",
-      "tipo": "Indicação / Proposição",
       "titulo": "Indicação nº 20/2025",
       "ementa": "PATROLAMENTO E CASCALHAMENTO DAS ESTRADAS RURAIS",
       "status": "Aprovado",
@@ -7396,6 +7460,14 @@ window.RX = {
       "ementa": "SALA LÍLAS",
       "status": "Aprovado",
       "link": "https://camaraibaiti.pr.gov.br/proposicao/view/9964/indicacao-n-212025"
+    },
+    {
+      "autor": "Vera do Julinho",
+      "tipo": "Projeto de Lei",
+      "titulo": "PROJETO DE LEI Nº 11, DE 07 DE DEZEMBRO DE 2026.",
+      "ementa": "Concede Auxílio-Alimentação Natalino para os servidores efetivos da Câmara.",
+      "status": "Entrada PlenárioEntrada Plenário",
+      "link": "https://camaraibaiti.pr.gov.br/projeto/view/6452/projeto-de-lei-n-11-de-07-de-dezembro-de-2026"
     },
     {
       "autor": "Vera do Julinho",
@@ -7426,7 +7498,7 @@ window.RX = {
       "tipo": "Indicação / Proposição",
       "titulo": "RESOLUÇÃO 005 DE 2026",
       "ementa": "abertura de crédito adicional suplementar constante no Projeto de Resolução está sendo solicitada para suplementar a dotação orçamentária de Outros Serviços de Terceiros – Pessoa Jurídica, para reforma, pintura, manutenção e melhorias no prédio da sede da Câmara Municipal.",
-      "status": "Em tramitação",
+      "status": "INTEGRA - PROJETO DE RESOLUÇÃO Nº 005/2026Integra",
       "link": "https://camaraibaiti.pr.gov.br/projeto/view/5821/resolucao-005-de-2026"
     },
     {
@@ -7567,6 +7639,30 @@ window.RX = {
     }
   ],
   "votacoes": [
+    {
+      "vereador": "Andre Sub Zero",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Andre Sub Zero",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Andre Sub Zero",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Andre Sub Zero",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
     {
       "vereador": "Andre Sub Zero",
       "materia": "DISPENSA DE INTERSTÍCIO PARA 2ª VOTAÇÃO DO ANTEPROJETO 036/2026",
@@ -7941,6 +8037,192 @@ window.RX = {
     },
     {
       "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 339, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 338, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 337, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 336, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "SEGUNDA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PRIMEIRA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Beto da Vila Guay",
       "materia": "ANTEPROJETO DE LEI Nº 036-2026",
       "status": "Aprovado",
       "voto": "A favor"
@@ -9597,7 +9879,7 @@ window.RX = {
     },
     {
       "vereador": "Beto da Vila Guay",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -10293,7 +10575,7 @@ window.RX = {
     },
     {
       "vereador": "Beto da Vila Guay",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -10761,12 +11043,6 @@ window.RX = {
     },
     {
       "vereador": "Beto da Vila Guay",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Beto da Vila Guay",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -10917,7 +11193,7 @@ window.RX = {
     },
     {
       "vereador": "Beto da Vila Guay",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -11224,18 +11500,6 @@ window.RX = {
     {
       "vereador": "Beto da Vila Guay",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Beto da Vila Guay",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Beto da Vila Guay",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -11799,7 +12063,7 @@ window.RX = {
     },
     {
       "vereador": "Beto da Vila Guay",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -11853,7 +12117,7 @@ window.RX = {
     },
     {
       "vereador": "Beto da Vila Guay",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -12100,6 +12364,192 @@ window.RX = {
     {
       "vereador": "Beto da Vila Guay",
       "materia": "REQUERIMENTO 04-2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 339, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 338, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 337, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 336, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "SEGUNDA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PRIMEIRA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Márcia",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -13659,7 +14109,7 @@ window.RX = {
     },
     {
       "vereador": "Márcia",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -14355,7 +14805,7 @@ window.RX = {
     },
     {
       "vereador": "Márcia",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -14823,12 +15273,6 @@ window.RX = {
     },
     {
       "vereador": "Márcia",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Márcia",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -14979,7 +15423,7 @@ window.RX = {
     },
     {
       "vereador": "Márcia",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -15358,18 +15802,6 @@ window.RX = {
     {
       "vereador": "Márcia",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Márcia",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Márcia",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -15933,7 +16365,7 @@ window.RX = {
     },
     {
       "vereador": "Márcia",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -15987,7 +16419,7 @@ window.RX = {
     },
     {
       "vereador": "Márcia",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -16234,6 +16666,192 @@ window.RX = {
     {
       "vereador": "Márcia",
       "materia": "REQUERIMENTO 04-2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 339, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 338, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 337, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 336, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "SEGUNDA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PRIMEIRA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "César Tropesso",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -17817,7 +18435,7 @@ window.RX = {
     },
     {
       "vereador": "César Tropesso",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -18513,7 +19131,7 @@ window.RX = {
     },
     {
       "vereador": "César Tropesso",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -18981,12 +19599,6 @@ window.RX = {
     },
     {
       "vereador": "César Tropesso",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "César Tropesso",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -19137,7 +19749,7 @@ window.RX = {
     },
     {
       "vereador": "César Tropesso",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -19456,18 +20068,6 @@ window.RX = {
     {
       "vereador": "César Tropesso",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "César Tropesso",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "César Tropesso",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -19965,7 +20565,7 @@ window.RX = {
     },
     {
       "vereador": "César Tropesso",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -20019,7 +20619,7 @@ window.RX = {
     },
     {
       "vereador": "César Tropesso",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -20266,6 +20866,192 @@ window.RX = {
     {
       "vereador": "César Tropesso",
       "materia": "REQUERIMENTO 04-2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 339, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 338, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 337, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 336, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "SEGUNDA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PRIMEIRA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Dudu",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -21951,7 +22737,7 @@ window.RX = {
     },
     {
       "vereador": "Dudu",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -22647,7 +23433,7 @@ window.RX = {
     },
     {
       "vereador": "Dudu",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -22899,12 +23685,6 @@ window.RX = {
     },
     {
       "vereador": "Dudu",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Dudu",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -23055,7 +23835,7 @@ window.RX = {
     },
     {
       "vereador": "Dudu",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -23428,18 +24208,6 @@ window.RX = {
     {
       "vereador": "Dudu",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Dudu",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Dudu",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -24003,7 +24771,7 @@ window.RX = {
     },
     {
       "vereador": "Dudu",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -24057,7 +24825,7 @@ window.RX = {
     },
     {
       "vereador": "Dudu",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -24304,6 +25072,192 @@ window.RX = {
     {
       "vereador": "Dudu",
       "materia": "REQUERIMENTO 04-2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 339, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 338, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 337, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 336, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "SEGUNDA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PRIMEIRA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Marli",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -25935,7 +26889,7 @@ window.RX = {
     },
     {
       "vereador": "Marli",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -26631,7 +27585,7 @@ window.RX = {
     },
     {
       "vereador": "Marli",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -27099,12 +28053,6 @@ window.RX = {
     },
     {
       "vereador": "Marli",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Marli",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -27255,7 +28203,7 @@ window.RX = {
     },
     {
       "vereador": "Marli",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -27634,18 +28582,6 @@ window.RX = {
     {
       "vereador": "Marli",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Marli",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Marli",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -28209,7 +29145,7 @@ window.RX = {
     },
     {
       "vereador": "Marli",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -28263,7 +29199,7 @@ window.RX = {
     },
     {
       "vereador": "Marli",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -28510,6 +29446,144 @@ window.RX = {
     {
       "vereador": "Marli",
       "materia": "REQUERIMENTO 04-2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "Abstenção"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tadeu Melancia",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -30189,7 +31263,7 @@ window.RX = {
     },
     {
       "vereador": "Tadeu Melancia",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -30885,7 +31959,7 @@ window.RX = {
     },
     {
       "vereador": "Tadeu Melancia",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -31353,12 +32427,6 @@ window.RX = {
     },
     {
       "vereador": "Tadeu Melancia",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Tadeu Melancia",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -31509,7 +32577,7 @@ window.RX = {
     },
     {
       "vereador": "Tadeu Melancia",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -31888,18 +32956,6 @@ window.RX = {
     {
       "vereador": "Tadeu Melancia",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Tadeu Melancia",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Tadeu Melancia",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -32457,7 +33513,7 @@ window.RX = {
     },
     {
       "vereador": "Tadeu Melancia",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -32511,7 +33567,7 @@ window.RX = {
     },
     {
       "vereador": "Tadeu Melancia",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -32758,6 +33814,192 @@ window.RX = {
     {
       "vereador": "Tadeu Melancia",
       "materia": "REQUERIMENTO 04-2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 339, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 338, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 337, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 336, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "SEGUNDA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PRIMEIRA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Tania Constantino",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -34389,7 +35631,7 @@ window.RX = {
     },
     {
       "vereador": "Tania Constantino",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -35085,7 +36327,7 @@ window.RX = {
     },
     {
       "vereador": "Tania Constantino",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -35553,12 +36795,6 @@ window.RX = {
     },
     {
       "vereador": "Tania Constantino",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Tania Constantino",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -35709,7 +36945,7 @@ window.RX = {
     },
     {
       "vereador": "Tania Constantino",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -36082,18 +37318,6 @@ window.RX = {
     {
       "vereador": "Tania Constantino",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Tania Constantino",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Tania Constantino",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -36651,7 +37875,7 @@ window.RX = {
     },
     {
       "vereador": "Tania Constantino",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -36705,7 +37929,7 @@ window.RX = {
     },
     {
       "vereador": "Tania Constantino",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -36952,6 +38176,192 @@ window.RX = {
     {
       "vereador": "Tania Constantino",
       "materia": "REQUERIMENTO 04-2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 339, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 338, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 337, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 336, DE 30 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "SEGUNDA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "DELIBERAÇÃO SOBRE A DISPENSA DE INTERSTÍCIO PARA A SEGUNDA VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PRIMEIRA DISCUSSÃO E VOTAÇÃO DO ANTEPROJETO DE LEI Nº 045/2025",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "Aprovação da ata da 79ª Sessão Ordinária da 19ª Legislatura, realizada em data de 30 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 334, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 333, DE 23 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 332, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 331, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 330, DE 19 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PROJETO DE LEI Nº 010, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "Aprovação da ata da 78ª Sessão Ordinária da 19ª Legislatura, realizada em 23 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 329, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Reprovado",
+      "voto": "Contra"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 328, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 327, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 236, DE 06 DE JULHO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 325, DE 13 DE NOVEMBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 015, DE 16 DE NOVEMBRO DE 2026. (Iniciativa da Mesa Diretiva). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 014/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 013, DE 16 DE NOVEMBRO DE 2026. SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PROJETO DE RESOLUÇÃO Nº 011, DE 10 DE NOVEMBRO DE 2026. (Oriundo do Poder Legislativo). SÚMULA:",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PROPOSTA DE EMENDA À LEI ORGÂNICA Nº 001/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "PROJETO DE LEI Nº 010/2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "Aprovação da ata da 77ª Sessão Ordinária da 19ª Legislatura, realizada em 16 de novembro de 2026.",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 324 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 323 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 322 DE 19 DE OUTUBRO DE 2026",
+      "status": "Aprovado",
+      "voto": "A favor"
+    },
+    {
+      "vereador": "Vera do Julinho",
+      "materia": "INDICAÇÃO Nº 321 DE 19 DE OUTUBRO DE 2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -38481,7 +39891,7 @@ window.RX = {
     },
     {
       "vereador": "Vera do Julinho",
-      "materia": "PROJETO DE LEI Nº 005, DE 02 DE MARÇO DE 2026.",
+      "materia": "PROJETO DE LEI Nº 005, DE 25 DE JUNHO DE 2025.",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -39177,7 +40587,7 @@ window.RX = {
     },
     {
       "vereador": "Vera do Julinho",
-      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/02/2026",
+      "materia": "ANTEPROJETO DE LEI Nº 001  DE 23/01/2026",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -39645,12 +41055,6 @@ window.RX = {
     },
     {
       "vereador": "Vera do Julinho",
-      "materia": "PROJETO DE RESOLUÇÃO nº 003/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Vera do Julinho",
       "materia": "Ata da 37ª Sessão Ordinária da 19ª Legislatura",
       "status": "Aprovado",
       "voto": "A favor"
@@ -39801,7 +41205,7 @@ window.RX = {
     },
     {
       "vereador": "Vera do Julinho",
-      "materia": "MOÇÃO DE APLAUSO Nº 004-2025",
+      "materia": "MOÇÃO Nº 004-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -40174,18 +41578,6 @@ window.RX = {
     {
       "vereador": "Vera do Julinho",
       "materia": "PROJETO DE LEI Nº 007/2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Vera do Julinho",
-      "materia": "Anteprojeto de Lei nº 029-2025",
-      "status": "Aprovado",
-      "voto": "A favor"
-    },
-    {
-      "vereador": "Vera do Julinho",
-      "materia": "Anteprojeto de Lei nº 029-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -40707,7 +42099,7 @@ window.RX = {
     },
     {
       "vereador": "Vera do Julinho",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },
@@ -40761,7 +42153,7 @@ window.RX = {
     },
     {
       "vereador": "Vera do Julinho",
-      "materia": "ANTEPROJETO DE LEI Nº 009-2025",
+      "materia": "ANTEPROJETO DE LEI COMPLEMENTAR Nº 009-2025",
       "status": "Aprovado",
       "voto": "A favor"
     },

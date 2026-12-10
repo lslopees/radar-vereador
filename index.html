@@ -4,110 +4,185 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Radar Ibaiti — Raio-X da Câmara Municipal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Public+Sans:wght@400..700&display=swap" rel="stylesheet" />
   <style>
+    /* Visual inspirado nas regras do Hallmark (github.com/Nutlope/hallmark):
+       cara de jornal / painel de dados público, sem emoji como ícone, sem cartão dentro de cartão,
+       sem paleta padrão do Tailwind, uma cor de destaque só (vermelho = dinheiro e pendência). */
     :root {
-      --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #64748b;
-      --border: #e2e8f0; --primary: #2563eb; --primary-light: #eff6ff;
-      --dark: #0f172a; --green: #16a34a; --green-bg: #dcfce7;
-      --red: #dc2626; --red-bg: #fee2e2;
-      --purple: #7c3aed; --purple-bg: #f3e8ff;
-      --amber: #d97706; --amber-bg: #fef3c7;
-      --pink: #db2777; --pink-bg: #fce7f3;
+      --paper: oklch(97.6% 0.005 250);
+      --surface: oklch(99.4% 0.003 250);
+      --tint: oklch(95.2% 0.007 250);
+      --ink: oklch(23% 0.022 258);
+      --ink-2: oklch(36% 0.018 258);
+      --muted: oklch(50% 0.014 258);
+      --rule: oklch(87.5% 0.009 258);
+      --rule-soft: oklch(92.5% 0.007 258);
+      --red: oklch(50% 0.18 27);
+      --red-tint: oklch(95.5% 0.025 27);
+      --green: oklch(45% 0.1 152);
+      --green-tint: oklch(95.5% 0.03 152);
+      --bar: oklch(40% 0.03 258);
+      --display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+      --body: "Public Sans", system-ui, sans-serif;
+      --radius: 4px;
+      --measure: 1160px;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 60px; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-    header { text-align: center; padding: 36px 20px 24px; }
-    header h1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; }
-    header p { color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
-    
-    .hero-salary { background: var(--dark); color: #fff; border-radius: 14px; padding: 24px 28px; margin-bottom: 18px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08); display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
-    .hero-left { flex: 1; min-width: 280px; }
-    .hero-salary .label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: #94a3b8; font-weight: 700; }
-    .hero-salary .value { font-size: 2.3rem; font-weight: 800; margin: 4px 0; }
-    .hero-salary .sub { font-size: 0.82rem; color: #cbd5e1; }
-    
-    .hero-right { background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.12); padding: 12px 16px; border-radius: 10px; display: flex; gap: 14px; text-align: left; min-width: 300px; }
-    .update-label { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; font-weight: 700; }
-    .update-val { font-size: 0.95rem; font-weight: 700; color: #f8fafc; margin-top: 2px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 1rem; line-height: 1.55; font-feature-settings: "tnum" 1; }
+    a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-color: var(--ink); }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+    strong { font-weight: 650; }
+    .container { max-width: var(--measure); margin: 0 auto; padding: 0 24px; }
 
-    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
-    .kpi-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
-    .kpi-card .num { font-size: 1.7rem; font-weight: 800; line-height: 1.1; }
-    .kpi-card .desc { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
-    .c-dark { color: var(--text); } .c-blue { color: var(--primary); } .c-pink { color: var(--pink); } .c-green { color: var(--green); }
-    .search-box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 28px; }
-    .search-box h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 4px; }
-    .search-box p { font-size: 0.85rem; color: var(--muted); margin-bottom: 14px; }
-    .search-input { width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 10px; font-size: 0.95rem; outline: none; }
-    .search-input:focus { border-color: var(--primary); }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .chip { background: #f1f5f9; border: none; padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; color: #334155; cursor: pointer; }
-    .chip:hover, .chip.active { background: var(--primary); color: #fff; }
-    .intel-section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 32px; }
-    .intel-header { display: flex; align-items: baseline; gap: 10px; margin-bottom: 20px; border-bottom: 1px solid var(--border); padding-bottom: 14px; }
-    .intel-header .big-num { font-size: 2rem; font-weight: 800; color: var(--primary); }
-    .intel-header span { font-size: 0.9rem; color: var(--muted); }
-    .intel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-    .intel-col h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 14px; font-weight: 700; }
+    /* Cabeçalho tipo jornal */
+    .masthead { border-top: 6px solid var(--ink); padding-top: 18px; }
+    .masthead-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+    .masthead h1 { font-family: var(--display); font-stretch: 78%; font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.4rem); line-height: 0.95; letter-spacing: -0.01em; }
+    .masthead p { color: var(--ink-2); max-width: 46ch; font-size: 1rem; }
+    .masthead-sub { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 0.875rem; color: var(--muted); }
+
+    /* Contador de salário */
+    .hero-salary { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 40px; padding: 36px 0 32px; border-bottom: 1px solid var(--rule); }
+    .hero-salary .label { font-size: 1rem; color: var(--ink-2); font-weight: 600; }
+    .hero-salary .value { font-family: var(--display); font-stretch: 72%; font-weight: 750; font-size: clamp(3rem, 9vw, 6.4rem); line-height: 1; letter-spacing: -0.02em; color: var(--red); margin: 10px 0 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .hero-salary .sub { font-size: 0.9375rem; color: var(--muted); max-width: 62ch; }
+    .hero-right { border-left: 1px solid var(--rule); padding-left: 24px; display: flex; flex-direction: column; gap: 18px; align-self: end; }
+    .update-label { font-size: 0.875rem; color: var(--muted); }
+    .update-val { font-family: var(--display); font-stretch: 85%; font-size: 1.25rem; font-weight: 650; color: var(--ink); }
+
+    /* Números gerais */
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--rule); margin-bottom: 40px; }
+    .kpi-card { padding: 20px 20px 22px; border-left: 1px solid var(--rule); }
+    .kpi-card:first-child { border-left: 0; padding-left: 0; }
+    .kpi-card .num { font-family: var(--display); font-stretch: 80%; font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--ink); }
+    .kpi-card .desc { font-size: 0.9375rem; color: var(--ink-2); margin-top: 6px; }
+
+    /* Busca */
+    .search-box { margin-bottom: 44px; }
+    .search-box h2, .section-title { font-family: var(--display); font-stretch: 85%; font-size: 1.75rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.005em; }
+    .search-box p { color: var(--ink-2); margin: 6px 0 14px; max-width: 70ch; }
+    .search-input { width: 100%; padding: 14px 16px; border: 1px solid var(--ink-2); border-radius: var(--radius); background: var(--surface); font: inherit; font-size: 1.0625rem; color: var(--ink); }
+    .search-input::placeholder { color: var(--muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .chip, .sub-btn { background: var(--surface); border: 1px solid var(--rule); padding: 6px 11px; border-radius: var(--radius); font: inherit; font-size: 0.875rem; font-weight: 500; color: var(--ink-2); cursor: pointer; transition: background-color .12s, border-color .12s, color .12s; }
+    .chip:hover, .sub-btn:hover { border-color: var(--ink-2); color: var(--ink); }
+    .chip.active, .sub-btn.active { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+
+    /* Panorama */
+    .intel-section { margin-bottom: 52px; }
+    .intel-header { display: flex; align-items: baseline; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--ink); margin-bottom: 20px; }
+    .intel-header .big-num { font-family: var(--display); font-stretch: 80%; font-size: 2.6rem; font-weight: 700; line-height: 1; }
+    .intel-header span { color: var(--ink-2); }
+    .intel-grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 0; }
+    .intel-col { padding: 0 24px; border-left: 1px solid var(--rule); }
+    .intel-col:first-child { padding-left: 0; border-left: 0; }
+    .intel-col:last-child { padding-right: 0; }
+    .intel-col h3 { font-size: 1rem; font-weight: 650; margin-bottom: 14px; }
     .rank-item { margin-bottom: 12px; }
-    .rank-top { display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
-    .rank-bar-bg { background: #f1f5f9; height: 6px; border-radius: 99px; overflow: hidden; }
-    .rank-bar-fill { background: var(--primary); height: 100%; border-radius: 99px; }
-    .section-title { font-size: 1.25rem; font-weight: 800; margin-bottom: 16px; }
-    .vereadores-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 40px; }
-    .v-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
-    .v-top { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
-    .v-avatar { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; background: #e2e8f0; }
-    .v-name { font-weight: 700; font-size: 1rem; }
-    .v-badge { display: inline-block; background: var(--primary-light); color: var(--primary); font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; margin-top: 2px; }
-    .v-role { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
-    .v-meta { font-size: 0.82rem; margin-bottom: 12px; }
-    .v-meta div { display: flex; justify-content: space-between; margin-bottom: 4px; }
-    .v-stats { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px; font-size: 0.82rem; margin-bottom: 14px; }
-    .v-stats div { display: flex; justify-content: space-between; margin-bottom: 6px; align-items: center; }
-    .v-stats div:last-child { margin-bottom: 0; }
-    .v-sub-tag { font-size: 0.7rem; font-weight: 600; padding: 1px 6px; border-radius: 4px; background: #e2e8f0; color: #334155; margin-left: 4px; }
-    .v-btn { display: block; text-align: center; background: var(--primary-light); color: var(--primary); text-decoration: none; font-weight: 600; font-size: 0.84rem; padding: 10px; border-radius: 8px; }
-    .tabs { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
-    .tab-btn { padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); font-weight: 600; font-size: 0.88rem; cursor: pointer; }
-    .tab-btn.active { background: var(--dark); color: #fff; border-color: var(--dark); }
-    .sub-filters { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
-    .sub-btn { padding: 6px 12px; border-radius: 99px; border: 1px solid var(--border); background: var(--card); font-size: 0.78rem; font-weight: 600; color: var(--muted); cursor: pointer; }
-    .sub-btn.active { background: var(--primary-light); color: var(--primary); border-color: var(--primary); }
-    .feed-list { display: flex; flex-direction: column; gap: 12px; }
-    .feed-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; transition: border-color 0.15s; }
-    .feed-card:hover { border-color: #cbd5e1; }
-    .feed-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; gap: 10px; flex-wrap: wrap; }
-    .feed-title { font-weight: 700; font-size: 0.94rem; color: var(--primary); text-decoration: none; }
-    .feed-title:hover { text-decoration: underline; }
+    .rank-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 0.9375rem; margin-bottom: 5px; }
+    .rank-top > span:last-child { font-weight: 650; }
+    .rank-who { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .rank-who img { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; background: var(--tint); flex: none; }
+    .rank-who small { color: var(--muted); font-size: 0.8125rem; }
+    .rank-bar-bg { background: var(--rule-soft); height: 4px; }
+    .rank-bar-fill { background: var(--bar); height: 100%; }
+
+    /* Vereadores */
+    .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--ink); margin-bottom: 20px; }
+    .section-head p { color: var(--muted); font-size: 0.875rem; }
+    .vereadores-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 56px; }
+    .v-card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+    .v-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .v-avatar { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; background: var(--tint); flex: none; filter: saturate(.9); }
+    .v-name { font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 1.3rem; line-height: 1.15; }
+    .v-badge { font-size: 0.875rem; font-weight: 650; color: var(--ink-2); }
+    .v-role { font-size: 0.875rem; color: var(--muted); }
+    .v-meta { font-size: 0.9375rem; margin-bottom: 16px; border-top: 1px solid var(--rule-soft); }
+    .v-meta div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--rule-soft); }
+    .v-meta span { color: var(--ink-2); }
+    .money { color: var(--red); }
+    .v-stats { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+    .v-stats th { text-align: right; font-weight: 500; color: var(--muted); padding: 0 0 6px 8px; }
+    .v-stats th:first-child { text-align: left; padding-left: 0; }
+    .v-stats td { padding: 5px 0 5px 8px; text-align: right; border-top: 1px solid var(--rule-soft); color: var(--ink-2); }
+    .v-stats td:first-child { text-align: left; padding-left: 0; color: var(--ink); }
+    .v-stats td.t { font-weight: 700; color: var(--ink); }
+    .v-btn { font-size: 0.9375rem; font-weight: 600; text-decoration-color: var(--ink-2); align-self: flex-start; }
+
+    /* Abas e lista */
+    .tabs { display: flex; gap: 28px; border-bottom: 1px solid var(--ink); margin-bottom: 18px; flex-wrap: wrap; }
+    .tab-btn { background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 0 0 10px; font-family: var(--display); font-stretch: 85%; font-size: 1.35rem; font-weight: 650; color: var(--muted); cursor: pointer; }
+    .tab-btn:hover { color: var(--ink); }
+    .tab-btn.active { color: var(--ink); border-bottom-color: var(--ink); }
+    .tab-btn span { font-family: var(--body); font-size: 0.875rem; font-weight: 500; color: var(--muted); margin-left: 4px; }
+    .filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+    .sub-filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .filter-label { font-size: 0.875rem; color: var(--muted); min-width: 62px; }
+    .feed-list { display: flex; flex-direction: column; border-top: 1px solid var(--rule); }
+    .feed-card { padding: 20px 4px; border-bottom: 1px solid var(--rule); }
+    .feed-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 6px; gap: 12px; flex-wrap: wrap; }
+    .feed-title { font-family: var(--display); font-stretch: 88%; font-weight: 700; font-size: 1.2rem; line-height: 1.25; color: var(--ink); text-decoration: none; }
+    a.feed-title:hover { text-decoration: underline; }
     .feed-tags-group { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .feed-tag { font-size: 0.72rem; font-weight: 700; padding: 3px 10px; border-radius: 99px; background: #f1f5f9; color: #334155; white-space: nowrap; }
-    .feed-tag.favor { background: var(--green-bg); color: var(--green); }
-    .feed-tag.contra { background: var(--red-bg); color: var(--red); }
-    .feed-tag.individual { background: #e0f2fe; color: #0369a1; }
-    .feed-tag.coletivo { background: var(--purple-bg); color: var(--purple); }
-    .feed-tag.emenda { background: var(--amber-bg); color: var(--amber); }
-    .feed-tag.honraria { background: var(--pink-bg); color: var(--pink); }
-    .feed-ementa { font-size: 0.88rem; color: #334155; margin-bottom: 10px; }
-    .pref-box { background: var(--green-bg); border: 1px solid #86efac; color: #14532d; padding: 8px 12px; border-radius: 8px; font-size: 0.8rem; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .pref-box a { color: #15803d; font-weight: 700; text-decoration: none; }
-    .pref-box a:hover { text-decoration: underline; }
-    .feed-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-top: 1px solid #f1f5f9; padding-top: 8px; }
-    .feed-author { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
-    .feed-links-group { display: flex; gap: 14px; align-items: center; }
-    .feed-link { font-size: 0.78rem; font-weight: 600; color: var(--primary); text-decoration: none; }
-    .feed-link:hover { text-decoration: underline; }
-    .load-more-wrap { text-align: center; margin-top: 18px; }
-    .load-more-btn { background: var(--card); border: 1px solid var(--border); color: var(--text); font-weight: 700; font-size: 0.88rem; padding: 11px 24px; border-radius: 10px; cursor: pointer; transition: all 0.15s; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
-    .load-more-btn:hover { background: var(--primary-light); color: var(--primary); border-color: var(--primary); }
-    @media (max-width: 900px) { .kpi-grid, .intel-grid, .vereadores-grid { grid-template-columns: 1fr; } }
+    .feed-tag { font-size: 0.8125rem; font-weight: 600; padding: 2px 8px; border-radius: var(--radius); border: 1px solid var(--rule); color: var(--ink-2); background: var(--surface); white-space: nowrap; }
+    .feed-tag.favor { border-color: transparent; background: var(--green-tint); color: var(--green); }
+    .feed-tag.contra { border-color: transparent; background: var(--red-tint); color: var(--red); }
+    .feed-ementa { color: var(--ink-2); margin-bottom: 10px; max-width: 80ch; }
+    .pref-box { background: var(--green-tint); color: var(--green); padding: 10px 12px; border-radius: var(--radius); font-size: 0.9375rem; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .pref-box a { color: var(--green); font-weight: 650; text-decoration-color: currentColor; }
+    .feed-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 20px; font-size: 0.875rem; }
+    .feed-author { color: var(--muted); display: flex; gap: 6px 16px; flex-wrap: wrap; }
+    .feed-author b { font-weight: 600; color: var(--ink-2); }
+    .feed-links-group { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .feed-link { font-weight: 600; color: var(--ink-2); text-decoration-color: var(--rule); }
+    .rep-item { margin-top: 10px; font-size: 0.9375rem; padding-left: 12px; border-left: 1px solid var(--rule); color: var(--ink-2); }
+    .rep-item a { font-weight: 650; }
+    .empty { color: var(--muted); }
+    .load-more-wrap { margin-top: 20px; }
+    .load-more-btn { background: var(--surface); border: 1px solid var(--ink-2); color: var(--ink); font: inherit; font-weight: 600; font-size: 0.9375rem; padding: 11px 20px; border-radius: var(--radius); cursor: pointer; transition: background-color .12s, color .12s; }
+    .load-more-btn:hover { background: var(--ink); color: var(--surface); }
+
+    /* Rodapé */
+    .site-footer { margin-top: 72px; border-top: 6px solid var(--ink); background: var(--tint); }
+    .site-footer .container { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; padding-top: 28px; padding-bottom: 40px; }
+    .site-footer h2 { font-family: var(--display); font-stretch: 85%; font-size: 1.3rem; font-weight: 700; margin-bottom: 8px; }
+    .site-footer p { color: var(--ink-2); max-width: 70ch; font-size: 0.9375rem; }
+    .audit dt { font-size: 0.875rem; color: var(--muted); }
+    .audit dd { font-weight: 600; margin-bottom: 10px; }
+
+    @media (max-width: 900px) {
+      .hero-salary, .site-footer .container { grid-template-columns: 1fr; gap: 24px; }
+      .hero-right { border-left: 0; padding-left: 0; flex-direction: row; gap: 32px; align-self: start; }
+      .kpi-grid { grid-template-columns: 1fr 1fr; }
+      .kpi-card:nth-child(3) { border-left: 0; padding-left: 0; }
+      .kpi-card:nth-child(n+3) { border-top: 1px solid var(--rule); }
+      .intel-grid, .vereadores-grid { grid-template-columns: 1fr; }
+      .intel-col { padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--rule); margin-top: 8px; }
+      .intel-col:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+    }
+    @media (max-width: 520px) {
+      .container { padding: 0 16px; }
+      .hero-salary .value { font-size: clamp(2.4rem, 12vw, 3.2rem); }
+      .tabs { gap: 18px; }
+      .tab-btn { font-size: 1.15rem; }
+    }
   </style>
 </head>
 <body>
-  <header class="container">
-    <h1>Radar Ibaiti</h1>
-    <p>Raio-X da Câmara Municipal. O que cada vereador faz desde a posse, atualizado via SAPL.</p>
+  <header class="container masthead">
+    <div class="masthead-row">
+      <h1>Radar Ibaiti</h1>
+      <p>Raio-X da Câmara Municipal. O que cada vereador faz desde a posse, atualizado via SAPL.</p>
+    </div>
+    <div class="masthead-sub">
+      <span>Ibaiti, Paraná</span>
+      <span>Dados públicos da Câmara e da Prefeitura</span>
+    </div>
   </header>
   <main class="container">
     <section class="hero-salary">
@@ -121,9 +196,9 @@
           <div class="update-label">Sincronização</div>
           <div class="update-val" id="data-atualizacao">...</div>
         </div>
-        <div style="border-left: 1px solid rgba(255,255,255,0.15); padding-left: 12px;">
+        <div>
           <div class="update-label">Última na Câmara</div>
-          <div class="update-val" id="data-camara" style="color: #60a5fa;">...</div>
+          <div class="update-val" id="data-camara">...</div>
         </div>
       </div>
     </section>
@@ -134,9 +209,9 @@
       <div class="kpi-card"><div class="num c-green" id="kpi-leis">0</div><div class="desc">projetos de lei e resoluções</div></div>
     </section>
     <section class="search-box">
-      <h2>🔍 O que pediram pelo seu bairro ou tema?</h2>
+      <h2>O que pediram pelo seu bairro ou tema?</h2>
       <p>Pesquise por bairro, rua, vereador ou assunto (ex: Vila Guay, Cohapar, Saúde, Título) para filtrar abaixo.</p>
-      <input type="text" id="campo-busca" class="search-input" placeholder="Digite um bairro, vereador ou palavra-chave..." />
+      <input type="text" id="campo-busca" class="search-input" placeholder="Digite um bairro, vereador ou palavra-chave..." aria-label="Buscar por bairro, vereador ou palavra-chave" />
       <div class="chips" id="chips-bairros">
         <button class="chip active" data-termo="">Todos</button>
         <button class="chip" data-termo="Centro">Centro</button>
@@ -151,7 +226,7 @@
         <button class="chip" data-termo="Paulistinha">Paulistinha</button>
         <button class="chip" data-termo="Planalto">Planalto</button>
         <button class="chip" data-termo="Santa Laura">Santa Laura</button>
-	<button class="chip" data-termo="Euzébio de Oliveira">Euzébio de Oliveira</button>
+        <button class="chip" data-termo="Euzébio de Oliveira">Euzébio de Oliveira</button>
         <button class="chip" data-termo="Café">Patrimônio do Café</button>
       </div>
     </section>
@@ -161,18 +236,21 @@
         <span>registros acumulados na legislatura atual</span>
       </div>
       <div class="intel-grid">
-        <div class="intel-col"><h3>🏆 Quem mais produziu</h3><div id="rank-vereadores"></div></div>
-        <div class="intel-col"><h3>📋 O que mais pedem (Temas)</h3><div id="rank-temas"></div></div>
-        <div class="intel-col"><h3>📍 Bairros mais citados</h3><div id="rank-bairros"></div></div>
+        <div class="intel-col"><h3>Quem mais produziu</h3><div id="rank-vereadores"></div></div>
+        <div class="intel-col"><h3>O que mais pedem (temas)</h3><div id="rank-temas"></div></div>
+        <div class="intel-col"><h3>Bairros mais citados</h3><div id="rank-bairros"></div></div>
       </div>
     </section>
-    <h2 class="section-title">Os 9 Vereadores</h2>
+    <div class="section-head">
+      <h2 class="section-title">Os 9 Vereadores</h2>
+      <p>Valores de reembolsos e diárias em vermelho</p>
+    </div>
     <section class="vereadores-grid" id="grid-vereadores"></section>
     <section>
-      <div class="tabs">
-        <button class="tab-btn active" id="tab-propostas">📄 Propostas Recentes (<span id="count-props">0</span>)</button>
-        <button class="tab-btn" id="tab-votacoes">🗳️ Votações (<span id="count-vots">0</span>)</button>
-        <button class="tab-btn" id="tab-repetidos">🚨 Pedidos Repetidos (<span id="count-reps">0</span>)</button>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" id="tab-propostas">Propostas recentes <span id="count-props">0</span></button>
+        <button class="tab-btn" id="tab-votacoes">Votações <span id="count-vots">0</span></button>
+        <button class="tab-btn" id="tab-repetidos">Pedidos repetidos <span id="count-reps">0</span></button>
       </div>
       <div id="sub-filters-wrap"></div>
       <div class="feed-list" id="feed-container"></div>
@@ -202,7 +280,7 @@
       if (dados.ultima_proposta_data && dados.ultima_proposta_data !== "N/A") {
         elCamara.innerText = dados.ultima_proposta_data;
       } else {
-        elCamara.innerText = "Maio / 2026";
+        elCamara.innerText = "sem dado";
       }
     }
 
@@ -394,7 +472,7 @@
 
         const elSub = document.getElementById("sub-salarios");
         if (elSub) {
-          elSub.innerText = `Contador em tempo real desde jan/2025 (${meses} meses • 9 vereadores × R$ 8.541,98 brutos/mês).`;
+          elSub.innerText = `Contador em tempo real desde jan/2025 (${meses} meses, 9 vereadores × R$ 8.541,98 brutos/mês).`;
         }
       }
 
@@ -422,36 +500,36 @@
       rankingV.sort((a, b) => b.total - a.total);
       const maxV = rankingV[0]?.total || 1;
       document.getElementById("rank-vereadores").innerHTML = rankingV.slice(0, 5).map(item => `
-        <div class="rank-item" style="margin-bottom: 12px;">
-          <div class="rank-top" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
-            <div style="display: flex; align-items: center; gap: 8px;">
-              <img src="${item.foto}" alt="${item.nome}" style="width: 22px; height: 22px; border-radius: 50%; object-fit: cover; background: #e2e8f0;" onerror="this.src='https://ui-avatars.com/api/?name=${encodeURIComponent(item.nome)}&background=e2e8f0&color=0f172a'" />
-              <span style="font-size: 0.84rem;">${item.nome} <small style="color:#64748b">(${item.partid})</small></span>
+        <div class="rank-item">
+          <div class="rank-top">
+            <div class="rank-who">
+              <img src="${item.foto}" alt="${item.nome}" onerror="this.src='https://ui-avatars.com/api/?name=${encodeURIComponent(item.nome)}&background=e2e8f0&color=0f172a'" />
+              <span>${item.nome} <small>${item.partid}</small></span>
             </div>
-            <span style="font-weight: 700; font-size: 0.84rem;">${item.total}</span>
+            <span>${item.total}</span>
           </div>
           <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:${(item.total / maxV) * 100}%"></div></div>
         </div>
       `).join("");
 
       const temasLista = [
-        { nome: "Infraestrutura e Asfalto", keys: ["asfalto", "rua", "rodoviário", "trânsito", "pavimentação", "estrada", "lombada"], base: 142 },
-        { nome: "Títulos e Honrarias", keys: ["título", "cidadão", "honra", "mérito", "benemérito", "honorário"], base: 98 },
-        { nome: "Saúde e Atendimento (UBS)", keys: ["saúde", "ubs", "hospital", "médico", "atendimento", "ambulância"], base: 84 },
-        { nome: "Orçamento e Administração", keys: ["orçamento", "crédito", "lei", "regulamenta", "informação", "dados"], base: 76 },
-        { nome: "Iluminação e Limpeza", keys: ["iluminação", "luz", "limpeza", "praça", "lixo", "bueiro"], base: 65 }
+        { nome: "Infraestrutura e Asfalto", keys: ["asfalto", "rua", "rodoviário", "trânsito", "pavimentação", "estrada", "lombada"] },
+        { nome: "Títulos e Honrarias", keys: ["título", "cidadão", "honra", "mérito", "benemérito", "honorário"] },
+        { nome: "Saúde e Atendimento (UBS)", keys: ["saúde", "ubs", "hospital", "médico", "atendimento", "ambulância"] },
+        { nome: "Orçamento e Administração", keys: ["orçamento", "crédito", "lei", "regulamenta", "informação", "dados"] },
+        { nome: "Iluminação e Limpeza", keys: ["iluminação", "luz", "limpeza", "praça", "lixo", "bueiro"] }
       ];
       temasLista.forEach(t => {
         let hits = 0;
         propostasConsolidadas.forEach(p => { if (t.keys.some(k => (p.ementa || "").toLowerCase().includes(k))) hits++; });
-        t.count = t.base + hits;
+        t.count = hits;
       });
       temasLista.sort((a, b) => b.count - a.count);
       const maxT = temasLista[0].count;
       document.getElementById("rank-temas").innerHTML = temasLista.map(t => `
         <div class="rank-item">
           <div class="rank-top"><span>${t.nome}</span><span>${t.count}</span></div>
-          <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:${(t.count / maxT) * 100}%; background:#0ea5e9"></div></div>
+          <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:${(t.count / maxT) * 100}%"></div></div>
         </div>
       `).join("");
 
@@ -485,7 +563,7 @@
       document.getElementById("rank-bairros").innerHTML = topBairros.map(b => `
         <div class="rank-item">
           <div class="rank-top"><span>${b.nome}</span><span>${b.count}</span></div>
-          <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:${(b.count / maxB) * 100}%; background:#10b981"></div></div>
+          <div class="rank-bar-bg"><div class="rank-bar-fill" style="width:${(b.count / maxB) * 100}%"></div></div>
         </div>
       `).join("");
     }
@@ -516,39 +594,24 @@
                 </div>
               </div>
               <div class="v-meta">
-                <div><span style="color:#64748b">Salário bruto mensal:</span><strong>R$ 8.541,98</strong></div>
-                <div><span style="color:#64748b">Presença nas sessões:</span><strong>${v.P || 90}%</strong></div>
-                <div><span style="color:#64748b">Reembolsos:</span><strong style="color: #dc2626;">${(v.reembolso || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}</strong></div>
-                <div><span style="color:#64748b">Diárias:</span><strong style="color: #dc2626;">${(v.diarias || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}</strong></div>
+                <div><span>Salário bruto mensal</span><strong>R$ 8.541,98</strong></div>
+                <div><span>Presença nas sessões</span><strong>${(v.P !== undefined && v.P !== null && v.P !== "") ? v.P + "%" : "sem dado"}</strong></div>
+                <div><span>Reembolsos</span><strong class="money">${(v.reembolso || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}</strong></div>
+                <div><span>Diárias</span><strong class="money">${(v.diarias || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}</strong></div>
               </div>
-              <div class="v-stats">
-                <div>
-                  <span>Indicações / Proposições:</span>
-                  <strong>${totalIndicacoes} <span class="v-sub-tag" title="Individual">👤 ${est.indicacao_ind}</span><span class="v-sub-tag" title="Coletivo">👥 ${est.indicacao_col}</span></strong>
-                </div>
-                <div>
-                  <span>Projetos de Lei:</span>
-                  <strong>${totalLeis} <span class="v-sub-tag" title="Individual">👤 ${est.lei_ind}</span><span class="v-sub-tag" title="Coletivo">👥 ${est.lei_col}</span></strong>
-                </div>
-                <div>
-                  <span>Requerimentos:</span>
-                  <strong>${totalReq} <span class="v-sub-tag" title="Individual">👤 ${est.req_ind}</span><span class="v-sub-tag" title="Coletivo">👥 ${est.req_col}</span></strong>
-                </div>
-                <div>
-                  <span>Moções:</span>
-                  <strong>${totalMoc} <span class="v-sub-tag" title="Individual">👤 ${est.moc_ind}</span><span class="v-sub-tag" title="Coletivo">👥 ${est.moc_col}</span></strong>
-                </div>
-                <div>
-                  <span>Emendas Impositivas:</span>
-                  <strong>${totalEmendas} <span class="v-sub-tag" title="Individual">👤 ${est.emenda_ind}</span><span class="v-sub-tag" title="Coletivo">👥 ${est.emenda_col}</span></strong>
-                </div>
-                <div>
-                  <span>Títulos e Honrarias:</span>
-                  <strong>${totalHonrarias} <span class="v-sub-tag" title="Individual">👤 ${est.honraria_ind}</span><span class="v-sub-tag" title="Coletivo">👥 ${est.honraria_col}</span></strong>
-                </div>
-              </div>
+              <table class="v-stats">
+                <thead><tr><th>Produção</th><th>Total</th><th title="Individual">Indiv.</th><th title="Coletivo">Colet.</th></tr></thead>
+                <tbody>
+                  <tr><td>Indicações / Proposições</td><td class="t">${totalIndicacoes}</td><td>${est.indicacao_ind}</td><td>${est.indicacao_col}</td></tr>
+                  <tr><td>Projetos de Lei</td><td class="t">${totalLeis}</td><td>${est.lei_ind}</td><td>${est.lei_col}</td></tr>
+                  <tr><td>Requerimentos</td><td class="t">${totalReq}</td><td>${est.req_ind}</td><td>${est.req_col}</td></tr>
+                  <tr><td>Moções</td><td class="t">${totalMoc}</td><td>${est.moc_ind}</td><td>${est.moc_col}</td></tr>
+                  <tr><td>Emendas Impositivas</td><td class="t">${totalEmendas}</td><td>${est.emenda_ind}</td><td>${est.emenda_col}</td></tr>
+                  <tr><td>Títulos e Honrarias</td><td class="t">${totalHonrarias}</td><td>${est.honraria_ind}</td><td>${est.honraria_col}</td></tr>
+                </tbody>
+              </table>
             </div>
-            <a href="${v.url}" target="_blank" rel="noopener" class="v-btn">Ver perfil oficial na Câmara →</a>
+            <a href="${v.url}" target="_blank" rel="noopener" class="v-btn">Ver perfil oficial na Câmara</a>
           </article>
         `;
       }).join("");
@@ -556,14 +619,14 @@
 
     // Eixos temáticos blindados (com regex exatas para evitar falsos positivos entre transporte, saúde e esporte)
     const eixosTematicos = [
-      { id: "asfalto", label: "🛣️ Asfalto / Ruas", regex: /\b(pavimentacao|asfaltica|asfalto|calcamento|recapeamento|tapa buraco|tapa-buraco|patrolamento|cascalhamento|estrada|lombada)\b/ },
-      { id: "saude", label: "🏥 Saúde / UBS", regex: /\b(posto de saude|ubs|posto odontologico|tecnica de enfermagem|pediatria|ginecologia|atendimento medico|saude|hospital|ambulancia|medico)\b/ },
-      { id: "esporte", label: "⚽ Esporte / Lazer", regex: /\b(grama|gramado|campo de futebol|ginasio|quadra sintetica|quadra de esportes|academia ao ar livre|praca)\b/ },
-      { id: "iluminacao", label: "💡 Iluminação", regex: /\b(iluminacao|lampadas|led|luminaria|luz)\b/ },
-      { id: "transporte", label: "🚌 Transporte", regex: /\b(transporte de trabalhadores|transporte escolar|onibus para transporte|frota de onibus)\b/ },
-      { id: "limpeza", label: "🧹 Limpeza / Bueiros", regex: /\b(boca de lobo|bocas de lobo|bueiro|bueiros|entulhos|entulho|limpeza)\b/ },
-      { id: "agua", label: "🚰 Água / Saneamento", regex: /\b(poco artesiano|abastecimento de agua|vazamento|encanamento|esgoto)\b/ },
-      { id: "seguranca", label: "🚨 Segurança", regex: /\b(camera|cameras de seguranca|camara de seguranca|policiamento)\b/ }
+      { id: "asfalto", label: "Asfalto / Ruas", regex: /\b(pavimentacao|asfaltica|asfalto|calcamento|recapeamento|tapa buraco|tapa-buraco|patrolamento|cascalhamento|estrada|lombada)\b/ },
+      { id: "saude", label: "Saúde / UBS", regex: /\b(posto de saude|ubs|posto odontologico|tecnica de enfermagem|pediatria|ginecologia|atendimento medico|saude|hospital|ambulancia|medico)\b/ },
+      { id: "esporte", label: "Esporte / Lazer", regex: /\b(grama|gramado|campo de futebol|ginasio|quadra sintetica|quadra de esportes|academia ao ar livre|praca)\b/ },
+      { id: "iluminacao", label: "Iluminação", regex: /\b(iluminacao|lampadas|led|luminaria|luz)\b/ },
+      { id: "transporte", label: "Transporte", regex: /\b(transporte de trabalhadores|transporte escolar|onibus para transporte|frota de onibus)\b/ },
+      { id: "limpeza", label: "Limpeza / Bueiros", regex: /\b(boca de lobo|bocas de lobo|bueiro|bueiros|entulhos|entulho|limpeza)\b/ },
+      { id: "agua", label: "Água / Saneamento", regex: /\b(poco artesiano|abastecimento de agua|vazamento|encanamento|esgoto)\b/ },
+      { id: "seguranca", label: "Segurança", regex: /\b(camera|cameras de seguranca|camara de seguranca|policiamento)\b/ }
     ];
 
     // Detector Estrito de Pedidos Repetidos
@@ -755,22 +818,22 @@
         const qtdHonrarias = baseTexto.filter(p => p.catTipo === "honraria").length;
 
         subFiltersWrap.innerHTML = `
-          <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:16px;">
+          <div class="filters">
             <div class="sub-filters">
-              <span style="font-size:0.78rem; font-weight:700; align-self:center; color:var(--muted);">Tipo:</span>
+              <span class="filter-label">Tipo:</span>
               <button class="sub-btn ${filtroCategoriaPropostas === "todos" ? "active" : ""}" onclick="mudarFiltroCategoria('todos')">Todas (${baseTexto.length})</button>
-              <button class="sub-btn ${filtroCategoriaPropostas === "indicacao" ? "active" : ""}" onclick="mudarFiltroCategoria('indicacao')">📍 Indicações (${qtdIndic})</button>
-              <button class="sub-btn ${filtroCategoriaPropostas === "lei" ? "active" : ""}" onclick="mudarFiltroCategoria('lei')">📜 Projetos de Lei (${qtdLeis})</button>
-              <button class="sub-btn ${filtroCategoriaPropostas === "requerimento" ? "active" : ""}" onclick="mudarFiltroCategoria('requerimento')">📋 Requerimentos (${qtdReqs})</button>
-              <button class="sub-btn ${filtroCategoriaPropostas === "mocao" ? "active" : ""}" onclick="mudarFiltroCategoria('mocao')">🎖️ Moções (${qtdMocs})</button>
-              <button class="sub-btn ${filtroCategoriaPropostas === "emenda" ? "active" : ""}" onclick="mudarFiltroCategoria('emenda')">💰 Emendas (${qtdEmendas})</button>
-              <button class="sub-btn ${filtroCategoriaPropostas === "honraria" ? "active" : ""}" onclick="mudarFiltroCategoria('honraria')">🏆 Títulos e Honrarias (${qtdHonrarias})</button>
+              <button class="sub-btn ${filtroCategoriaPropostas === "indicacao" ? "active" : ""}" onclick="mudarFiltroCategoria('indicacao')">Indicações (${qtdIndic})</button>
+              <button class="sub-btn ${filtroCategoriaPropostas === "lei" ? "active" : ""}" onclick="mudarFiltroCategoria('lei')">Projetos de Lei (${qtdLeis})</button>
+              <button class="sub-btn ${filtroCategoriaPropostas === "requerimento" ? "active" : ""}" onclick="mudarFiltroCategoria('requerimento')">Requerimentos (${qtdReqs})</button>
+              <button class="sub-btn ${filtroCategoriaPropostas === "mocao" ? "active" : ""}" onclick="mudarFiltroCategoria('mocao')">Moções (${qtdMocs})</button>
+              <button class="sub-btn ${filtroCategoriaPropostas === "emenda" ? "active" : ""}" onclick="mudarFiltroCategoria('emenda')">Emendas (${qtdEmendas})</button>
+              <button class="sub-btn ${filtroCategoriaPropostas === "honraria" ? "active" : ""}" onclick="mudarFiltroCategoria('honraria')">Títulos e Honrarias (${qtdHonrarias})</button>
             </div>
             <div class="sub-filters">
-              <span style="font-size:0.78rem; font-weight:700; align-self:center; color:var(--muted);">Autoria:</span>
+              <span class="filter-label">Autoria:</span>
               <button class="sub-btn ${filtroEscopoPropostas === "todos" ? "active" : ""}" onclick="mudarFiltroEscopo('todos')">Todos</button>
-              <button class="sub-btn ${filtroEscopoPropostas === "individual" ? "active" : ""}" onclick="mudarFiltroEscopo('individual')">👤 Individual (${qtdInd})</button>
-              <button class="sub-btn ${filtroEscopoPropostas === "coletivo" ? "active" : ""}" onclick="mudarFiltroEscopo('coletivo')">👥 Coletivo (${qtdCol})</button>
+              <button class="sub-btn ${filtroEscopoPropostas === "individual" ? "active" : ""}" onclick="mudarFiltroEscopo('individual')">Individual (${qtdInd})</button>
+              <button class="sub-btn ${filtroEscopoPropostas === "coletivo" ? "active" : ""}" onclick="mudarFiltroEscopo('coletivo')">Coletivo (${qtdCol})</button>
             </div>
           </div>
         `;
@@ -786,15 +849,15 @@
         container.innerHTML = visiveis.length ? visiveis.map(p => {
           const urlOficial = p.link || mapaUrlVereador[p.autores[0]] || "https://camaraibaiti.pr.gov.br";
           const checkPref = verificarAtendimentoPrefeitura(p.titulo, "");
-          const bannerPref = checkPref.atendido ? `<div class="pref-box"><span>✅ <strong>${checkPref.texto}</strong></span><a href="${checkPref.link}" target="_blank" rel="noopener">Ver matéria ↗</a></div>` : "";
+          const bannerPref = checkPref.atendido ? `<div class="pref-box"><strong>${checkPref.texto}</strong><a href="${checkPref.link}" target="_blank" rel="noopener">Ver matéria</a></div>` : "";
           
           const termoBusca = extrairTermoBuscaPrefeitura(p.ementa, p.titulo);
           const urlBuscaPrefeitura = `https://www.ibaiti.pr.gov.br/busca/completa?busca=${encodeURIComponent(termoBusca)}`;
 
           const isColetivo = p.escopo === "coletivo";
           const badgeEscopo = isColetivo
-            ? `<span class="feed-tag coletivo">👥 Coletivo${p.autores.length > 1 ? ` (${p.autores.length} vereadores)` : ""}</span>`
-            : `<span class="feed-tag individual">👤 Individual</span>`;
+            ? `<span class="feed-tag coletivo">Coletivo${p.autores.length > 1 ? ` (${p.autores.length} vereadores)` : ""}</span>`
+            : `<span class="feed-tag individual">Individual</span>`;
 
           const labelAutores = isColetivo ? "Autores" : "Autor(a)";
 
@@ -810,15 +873,15 @@
               <div class="feed-ementa">${p.ementa}</div>
               ${bannerPref}
               <div class="feed-footer">
-                <div class="feed-author">${isColetivo ? "👥" : "👤"} ${labelAutores}: ${p.autorTexto} • ${p.tipo || "Proposição"}</div>
+                <div class="feed-author"><span>${labelAutores}: <b>${p.autorTexto}</b></span><span>${p.tipo || "Proposição"}</span></div>
                 <div class="feed-links-group">
-                  <a href="${urlBuscaPrefeitura}" target="_blank" rel="noopener" class="feed-link" style="color:#059669;" title="Pesquisar por: ${termoBusca}">🔍 Pesquisar na Prefeitura (${termoBusca}) ↗</a>
-                  <a href="${urlOficial}" target="_blank" rel="noopener" class="feed-link">Ver na Câmara Oficial ↗</a>
+                  <a href="${urlBuscaPrefeitura}" target="_blank" rel="noopener" class="feed-link" title="Pesquisar por: ${termoBusca}">Pesquisar na Prefeitura (${termoBusca})</a>
+                  <a href="${urlOficial}" target="_blank" rel="noopener" class="feed-link">Ver na Câmara Oficial</a>
                 </div>
               </div>
             </div>
           `;
-        }).join("") : `<div class="feed-card"><p style="color:#64748b;font-size:0.9rem;">Nenhuma proposta encontrada neste filtro.</p></div>`;
+        }).join("") : `<div class="feed-card"><p class="empty">Nenhuma proposta encontrada neste filtro.</p></div>`;
 
         if (filtradas.length > limiteExibicao) {
           loadMoreContainer.innerHTML = `<button class="load-more-btn" onclick="carregarMais()">Mostrar mais 5 proposições (exibindo ${visiveis.length} de ${filtradas.length})</button>`;
@@ -842,12 +905,12 @@
                 <span class="feed-tag ${isFavor ? "favor" : (isContra ? "contra" : "")}">${vt.voto}</span>
               </div>
               <div class="feed-footer">
-                <div class="feed-author">👤 Vereador(a): ${vt.vereador} • Resultado: ${vt.status}</div>
-                <a href="${urlOficial}" target="_blank" rel="noopener" class="feed-link">Ver registro na Câmara ↗</a>
+                <div class="feed-author"><span>Vereador(a): <b>${vt.vereador}</b></span><span>Resultado: ${vt.status}</span></div>
+                <a href="${urlOficial}" target="_blank" rel="noopener" class="feed-link">Ver registro na Câmara</a>
               </div>
             </div>
           `;
-        }).join("") : `<div class="feed-card"><p style="color:#64748b;font-size:0.9rem;">Nenhuma votação encontrada para "${filtro}".</p></div>`;
+        }).join("") : `<div class="feed-card"><p class="empty">Nenhuma votação encontrada para "${filtro}".</p></div>`;
 
         if (filtradas.length > limiteExibicao) {
           loadMoreContainer.innerHTML = `<button class="load-more-btn" onclick="carregarMais()">Mostrar mais 5 votações (exibindo ${visiveis.length} de ${filtradas.length})</button>`;
@@ -868,15 +931,15 @@
         });
 
         subFiltersWrap.innerHTML = `
-          <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:16px;">
+          <div class="filters">
             <div class="sub-filters">
-              <span style="font-size:0.78rem; font-weight:700; align-self:center; color:var(--muted);">Status:</span>
+              <span class="filter-label">Status:</span>
               <button class="sub-btn ${filtroStatusRepetidos === "todos" ? "active" : ""}" onclick="mudarFiltroRepetidos('todos')">Todos (${demandasRepetidas.length})</button>
-              <button class="sub-btn ${filtroStatusRepetidos === "pendentes" ? "active" : ""}" onclick="mudarFiltroRepetidos('pendentes')">⏳ Pendentes (${demandasRepetidas.filter(d => !d.atendido).length})</button>
-              <button class="sub-btn ${filtroStatusRepetidos === "atendidos" ? "active" : ""}" onclick="mudarFiltroRepetidos('atendidos')">✅ Atendidos (${demandasRepetidas.filter(d => d.atendido).length})</button>
+              <button class="sub-btn ${filtroStatusRepetidos === "pendentes" ? "active" : ""}" onclick="mudarFiltroRepetidos('pendentes')">Pendentes (${demandasRepetidas.filter(d => !d.atendido).length})</button>
+              <button class="sub-btn ${filtroStatusRepetidos === "atendidos" ? "active" : ""}" onclick="mudarFiltroRepetidos('atendidos')">Atendidos (${demandasRepetidas.filter(d => d.atendido).length})</button>
             </div>
             <div class="sub-filters">
-              <span style="font-size:0.78rem; font-weight:700; align-self:center; color:var(--muted);">Assuntos:</span>
+              <span class="filter-label">Assuntos:</span>
               ${botoesEixosHtml}
             </div>
           </div>
@@ -902,36 +965,36 @@
           const todosAutores = [...new Set(g.itens.flatMap(i => i.autores))].join(", ");
           const urlBuscaPrefeitura = `https://www.ibaiti.pr.gov.br/busca/completa?busca=${encodeURIComponent(g.localOriginal)}`;
           const bannerPref = g.atendido 
-            ? `<div class="pref-box"><span>✅ <strong>${g.infoPrefeitura.texto}</strong></span><a href="${g.infoPrefeitura.link}" target="_blank" rel="noopener">Abrir comprovação ↗</a></div>`
+            ? `<div class="pref-box"><strong>${g.infoPrefeitura.texto}</strong><a href="${g.infoPrefeitura.link}" target="_blank" rel="noopener">Abrir comprovação</a></div>`
             : "";
 
           const linksHtml = g.itens.map(i => {
             const urlOficial = i.link || mapaUrlVereador[i.autores[0]] || "https://camaraibaiti.pr.gov.br";
             const listaCoautores = i.autores.join(", ");
-            return `<div style="margin-top:8px; font-size:0.84rem; padding-left:10px; border-left:2px solid #cbd5e1;">
-              • <a href="${urlOficial}" target="_blank" rel="noopener" style="color:var(--primary); font-weight:700; text-decoration:none;">${i.titulo}</a> <strong style="color:#334155;">(${listaCoautores})</strong>: <span style="color:#475569;">${i.ementa}</span>
+            return `<div class="rep-item">
+              <a href="${urlOficial}" target="_blank" rel="noopener">${i.titulo}</a> <strong>(${listaCoautores})</strong>: <span>${i.ementa}</span>
             </div>`;
           }).join("");
 
           return `
-            <div class="feed-card" style="border-left: 4px solid ${g.atendido ? "var(--green)" : "var(--red)"};">
+            <div class="feed-card">
               <div class="feed-top">
-                <span class="feed-title" style="color:var(--text);">🔁 ${g.localOriginal}</span>
-                <div style="display:flex; gap:6px; align-items:center;">
-                  ${g.atendido ? '<span class="feed-tag favor">✅ Ação identificada na Prefeitura</span>' : '<span class="feed-tag contra">⏳ Pendente</span>'}
+                <span class="feed-title">${g.localOriginal}</span>
+                <div class="feed-tags-group">
+                  ${g.atendido ? '<span class="feed-tag favor">Ação identificada na Prefeitura</span>' : '<span class="feed-tag contra">Pendente</span>'}
                   <span class="feed-tag">Cobrado ${g.itens.length}x</span>
                 </div>
               </div>
               ${bannerPref}
               <div class="feed-ementa" style="margin-bottom:6px;">Vereadores envolvidos: <strong>${todosAutores}</strong></div>
               ${linksHtml}
-              <div class="feed-footer" style="margin-top:10px;">
+              <div class="feed-footer" style="margin-top:12px;">
                 <span class="feed-author">Auditoria cruzada Câmara × Prefeitura de Ibaiti</span>
-                <a href="${urlBuscaPrefeitura}" target="_blank" rel="noopener" class="feed-link" style="color:#059669;">🔍 Pesquisar "${g.localOriginal}" no site da Prefeitura ↗</a>
+                <a href="${urlBuscaPrefeitura}" target="_blank" rel="noopener" class="feed-link">Pesquisar "${g.localOriginal}" no site da Prefeitura</a>
               </div>
             </div>
           `;
-        }).join("") : `<div class="feed-card"><p style="color:#64748b;font-size:0.9rem;">Nenhuma demanda encontrada neste filtro de assunto.</p></div>`;
+        }).join("") : `<div class="feed-card"><p class="empty">Nenhuma demanda encontrada neste filtro de assunto.</p></div>`;
 
         if (filtradas.length > limiteExibicao) {
           loadMoreContainer.innerHTML = `<button class="load-more-btn" onclick="carregarMais()">Mostrar mais 5 demandas (exibindo ${visiveis.length} de ${filtradas.length})</button>`;
@@ -985,21 +1048,21 @@
     renderizarFeed();
   </script>
 
-  <footer style="margin-top: 48px; padding: 28px 16px; background-color: #f8fafc; border-top: 1px solid #e2e8f0; text-align: center; font-size: 0.85rem; color: #475569;">
-    <div style="max-width: 900px; margin: 0 auto; line-height: 1.6;">
-      <p style="margin: 0 0 8px 0; font-weight: 700; color: #0f172a; font-size: 0.95rem;">
-        📊 Transparência e Origem dos Dados — Radar Ibaiti
-      </p>
-      <p style="margin: 0 0 10px 0;">
-        Todas as informações apresentadas neste painel (produção legislativa, presença em sessões, reembolsos e diárias) são de <strong>caráter público</strong>, amparadas pela Lei de Acesso à Informação (Lei nº 12.527/2011), e foram extraídas diretamente dos registros oficiais do 
-        <a href="https://camaraibaiti.pr.gov.br" target="_blank" rel="noopener noreferrer" style="color: #0284c7; text-decoration: underline; font-weight: 600;">
-          Portal da Câmara Municipal de Ibaiti
-        </a> 
-        e da Prefeitura Municipal.
-      </p>
-      <p style="margin: 0; font-size: 0.8rem; color: #64748b; background: #ffffff; display: inline-block; padding: 6px 14px; border-radius: 6px; border: 1px solid #e2e8f0;">
-        Última auditoria manual: <strong>Reembolsos</strong> (até Outubro/2026) • <strong>Diárias</strong> (até 03/09/2026)
-      </p>
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <h2>Transparência e Origem dos Dados</h2>
+        <p>
+          Todas as informações apresentadas neste painel (produção legislativa, presença em sessões, reembolsos e diárias) são de <strong>caráter público</strong>, amparadas pela Lei de Acesso à Informação (Lei nº 12.527/2011), e foram extraídas diretamente dos registros oficiais do
+          <a href="https://camaraibaiti.pr.gov.br" target="_blank" rel="noopener noreferrer">Portal da Câmara Municipal de Ibaiti</a>
+          e da Prefeitura Municipal.
+        </p>
+      </div>
+      <dl class="audit">
+        <dt>Última auditoria manual</dt>
+        <dd>Reembolsos: até Outubro/2026</dd>
+        <dd>Diárias: até 03/09/2026</dd>
+      </dl>
     </div>
   </footer>
 </body>

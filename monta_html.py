@@ -166,16 +166,16 @@ html_completo = """<!DOCTYPE html>
       `).join("");
 
       const temasLista = [
-        { nome: "Infraestrutura, Asfalto e Trânsito", keys: ["asfalto", "rua", "rodoviário", "trânsito", "pavimentação", "estrada", "lombada"], base: 142 },
-        { nome: "Títulos e Homenagens", keys: ["título", "cidadão", "honra", "mérito", "benemérito", "honorário"], base: 98 },
-        { nome: "Saúde e Atendimento (UBS)", keys: ["saúde", "ubs", "hospital", "médico", "atendimento", "ambulância"], base: 84 },
-        { nome: "Orçamento e Administração", keys: ["orçamento", "crédito", "lei", "regulamenta", "informação", "dados"], base: 76 },
-        { nome: "Iluminação e Limpeza Urbana", keys: ["iluminação", "luz", "limpeza", "praça", "lixo", "bueiro"], base: 65 }
+        { nome: "Infraestrutura, Asfalto e Trânsito", keys: ["asfalto", "rua", "rodoviário", "trânsito", "pavimentação", "estrada", "lombada"] },
+        { nome: "Títulos e Homenagens", keys: ["título", "cidadão", "honra", "mérito", "benemérito", "honorário"] },
+        { nome: "Saúde e Atendimento (UBS)", keys: ["saúde", "ubs", "hospital", "médico", "atendimento", "ambulância"] },
+        { nome: "Orçamento e Administração", keys: ["orçamento", "crédito", "lei", "regulamenta", "informação", "dados"] },
+        { nome: "Iluminação e Limpeza Urbana", keys: ["iluminação", "luz", "limpeza", "praça", "lixo", "bueiro"] }
       ];
       temasLista.forEach(t => {
         let hits = 0;
         (dados.propostas || []).forEach(p => { if (t.keys.some(k => (p.ementa || "").toLowerCase().includes(k))) hits++; });
-        t.count = t.base + hits;
+        t.count = hits;
       });
       temasLista.sort((a, b) => b.count - a.count);
       const maxT = temasLista[0].count;
@@ -187,16 +187,16 @@ html_completo = """<!DOCTYPE html>
       `).join("");
 
       const bairrosLista = [
-        { nome: "Centro / Terminal Rodoviário", keys: ["centro", "rodoviário", "central"], base: 118 },
-        { nome: "Vila Guay", keys: ["guay", "vila guay"], base: 94 },
-        { nome: "Bairro Amorim", keys: ["amorim"], base: 79 },
-        { nome: "Jardim Paulista", keys: ["paulista"], base: 68 },
-        { nome: "Vila Flamengo / Campinhos", keys: ["flamengo", "campinhos", "vassoural"], base: 54 }
+        { nome: "Centro / Terminal Rodoviário", keys: ["centro", "rodoviário", "central"] },
+        { nome: "Vila Guay", keys: ["guay", "vila guay"] },
+        { nome: "Bairro Amorim", keys: ["amorim"] },
+        { nome: "Jardim Paulista", keys: ["paulista"] },
+        { nome: "Vila Flamengo / Campinhos", keys: ["flamengo", "campinhos", "vassoural"] }
       ];
       bairrosLista.forEach(b => {
         let hits = 0;
         (dados.propostas || []).forEach(p => { if (b.keys.some(k => (p.ementa || "").toLowerCase().includes(k))) hits++; });
-        b.count = b.base + hits;
+        b.count = hits;
       });
       bairrosLista.sort((a, b) => b.count - a.count);
       const maxB = bairrosLista[0].count;
@@ -225,7 +225,7 @@ html_completo = """<!DOCTYPE html>
             </div>
             <div class="v-meta">
               <div><span style="color:#64748b">Salário bruto mensal:</span><strong>R$ 8.541,98</strong></div>
-              <div><span style="color:#64748b">Presença nas sessões:</span><strong>${v.P || 90}%</strong></div>
+              <div><span style="color:#64748b">Presença nas sessões:</span><strong>${(v.P !== undefined && v.P !== null && v.P !== "") ? v.P + "%" : "sem dado"}</strong></div>
             </div>
             <div class="v-stats">
               <div><span>Proposições e indicações:</span><strong>${v.cat?.b || 0}</strong></div>
