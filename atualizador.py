@@ -326,6 +326,62 @@ def extrair_tudo_vereador(v):
     )
 
 
+MESES = {
+    "janeiro": 1, "fevereiro": 2, "março": 3, "marco": 3, "abril": 4, "maio": 5, "junho": 6,
+    "julho": 7, "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12,
+}
+
+
+def data_da_ata(materia):
+    """Devolve 'AAAA-MM-DD' se a matéria for a aprovação de uma ata com data."""
+    texto = materia.lower()
+    if "ata" not in texto.split() and "ata da" not in texto:
+        return None
+    m = re.search(r"(\d{1,2})º? de ([a-zç]+) de (20\d\d)", texto)
+    if m and m.group(2) in MESES:
+        return f"{m.group(3)}-{MESES[m.group(2)]:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"(\d{2})/(\d{2})/(20\d\d)", texto)
+    if m:
+        return f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+    return None
+
+
+def marcar_sessao(vots):
+    """A Câmara lista os votos de cada vereador do mais novo para o mais antigo,
+    sem data. As atas aprovadas ("ata da 79ª Sessão... realizada em 30 de novembro")
+    servem de marco: cada voto recebe a data da última ata aprovada antes dele.
+    Também guarda a posição relativa dentro dessa sessão (0 = mais recente)."""
+    marco = "0000-00-00"
+    marcos = []
+    for vt in reversed(vots):
+        d = data_da_ata(vt["materia"])
+        if d and d > marco:
+            marco = d
+        marcos.append(marco)
+    marcos.reverse()
+    blocos = {}
+    for i, m in enumerate(marcos):
+        blocos.setdefault(m, []).append(i)
+    for m, idxs in blocos.items():
+        for pos, i in enumerate(idxs):
+            vots[i]["_sessao"] = m
+            vots[i]["_pos"] = pos / max(len(idxs), 1)
+
+
+def ordenar_votacoes(todas):
+    """Mais nova primeiro. Na mesma sessão, os votos da mesma matéria ficam juntos."""
+    grupo_pos = {}
+    for vt in todas:
+        chave = (vt["_sessao"], vt["materia"])
+        grupo_pos[chave] = min(grupo_pos.get(chave, 1.0), vt["_pos"])
+    todas.sort(key=lambda vt: (vt["vereador"]))
+    todas.sort(key=lambda vt: (grupo_pos[(vt["_sessao"], vt["materia"])], vt["materia"]))
+    todas.sort(key=lambda vt: vt["_sessao"], reverse=True)
+    for vt in todas:
+        vt.pop("_pos", None)
+        vt["sessao_apos"] = vt.pop("_sessao")
+
+
 def atualizar_tudo():
     dados_brutos = []
     todas_propostas = []
@@ -347,7 +403,10 @@ def atualizar_tudo():
             "diarias": total_diarias,
         })
         todas_propostas.extend(props)
+        marcar_sessao(vots)
         todas_votacoes.extend(vots)
+
+    ordenar_votacoes(todas_votacoes)
 
     print("Consultando portal oficial da Prefeitura de Ibaiti...")
     noticias_prefeitura = extrair_noticias_prefeitura()
